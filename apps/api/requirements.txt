@@ -1,0 +1,14 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+SQLAlchemy>=2.0.30
+GeoAlchemy2>=0.15.0
+psycopg2-binary>=2.9.9
+python-multipart>=0.0.9
+PyYAML>=6.0.1
+shapely>=2.0.0
+pyproj>=3.6.0
+geopandas>=0.14.0
+numpy>=1.26.0
+pillow>=10.0.0
+scikit-learn>=1.4.0

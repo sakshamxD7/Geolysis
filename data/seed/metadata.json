@@ -1,0 +1,93 @@
+{
+  "region": "Sample village block, Jaipur district",
+  "crs_metric": "EPSG:32643",
+  "crs_storage": "EPSG:4326",
+  "total_parcels": 238,
+  "origin_easting": 573874.9018683988,
+  "origin_northing": 2976252.3685919843,
+  "bounds_wgs84": {
+    "sw": [
+      75.74396330721437,
+      26.90610267241776
+    ],
+    "ne": [
+      75.75366756628156,
+      26.911648728295592
+    ],
+    "nw": [
+      75.74396330721437,
+      26.911648728295592
+    ],
+    "se": [
+      75.75366756628156,
+      26.90610267241776
+    ]
+  },
+  "gap_polygon_wgs84": [
+    [
+      75.75104180094507,
+      26.910534188439073
+    ],
+    [
+      75.75366756628156,
+      26.910534188439073
+    ],
+    [
+      75.75366756628156,
+      26.911648728295592
+    ],
+    [
+      75.75104180094507,
+      26.911648728295592
+    ],
+    [
+      75.75104180094507,
+      26.910534188439073
+    ]
+  ],
+  "batches": [
+    {
+      "batch_no": 1,
+      "name": "Field re-survey batch 1",
+      "description": "Orthomosaic re-georeferenced with GNSS control",
+      "touched_parcels": [
+        "KH-0046",
+        "KH-0065",
+        "KH-0075",
+        "KH-0131",
+        "KH-0138",
+        "KH-0173"
+      ]
+    },
+    {
+      "batch_no": 2,
+      "name": "Municipal register update",
+      "description": "Area and survey number corrections",
+      "touched_parcels": [
+        "KH-0014",
+        "KH-0017",
+        "KH-0041",
+        "KH-0042",
+        "KH-0044",
+        "KH-0108",
+        "KH-0168",
+        "KH-0181",
+        "KH-0201",
+        "KH-0205"
+      ]
+    },
+    {
+      "batch_no": 3,
+      "name": "Boundary re-survey batch 2",
+      "description": "Three encroachments corrected on the cadastral sheet",
+      "touched_parcels": [
+        "KH-0142",
+        "KH-0143",
+        "KH-0211",
+        "KH-0212",
+        "KH-0214",
+        "KH-0215"
+      ]
+    }
+  ]
+}

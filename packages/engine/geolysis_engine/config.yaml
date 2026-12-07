@@ -1,0 +1,40 @@
+# Geolysis Engine Configuration (PRD §11 & §8.4-8.5)
+# All weights, thresholds, tolerances, and penalties are externalized here
+# and can be modified at runtime via GET/PUT /api/v1/config or Engine Tuning sliders.
+
+region:
+  name: "Sample village block, Jaipur district"
+  crs_storage: "EPSG:4326"
+  crs_metric: "EPSG:32643"
+  origin_lat: 26.9117
+  origin_lon: 75.7440
+  width_m: 960.0
+  height_m: 620.0
+
+weights:
+  w1: 0.50  # Geometric agreement (IoU & GNSS fit)
+  w2: 0.30  # Attribute agreement (area, owner, survey no.)
+  w3: 0.20  # Source reliability (fraction of 4 sources present)
+
+thresholds:
+  green: 0.85            # score >= 0.85 and 0 unresolved conflicts -> Green (Verified)
+  red: 0.50              # score < 0.50 or any major conflict -> Red (Major conflict)
+  iou_match_min: 0.30    # minimum IoU to match unlabeled drone polygon to cadastral parcel
+  overlap_tol_m2: 3.0    # pairwise cadastral intersection > 3.0 m2 -> major overlap
+  deviation_minor_m: 2.0 # Hausdorff > 2.0 m -> minor boundary deviation
+  deviation_major_m: 5.0 # Hausdorff > 5.0 m -> major boundary deviation
+  area_minor_pct: 5.0    # municipal vs surveyed area diff > 5% -> minor area mismatch
+  area_major_pct: 15.0   # municipal vs surveyed area diff > 15% -> major area mismatch
+  owner_sim_min: 0.50    # token Jaccard similarity < 0.50 -> owner mismatch
+  densify_step_m: 3.0    # edge densification interval (m) for bidirectional Hausdorff
+
+penalties:
+  overlap: 0.30
+  dev_major: 0.25
+  dev_minor: 0.12
+  area_major: 0.22
+  area_minor: 0.08
+  id_mismatch: 0.12
+  owner_mismatch: 0.08
+  missing_municipal: 0.08
+  no_drone: 0.06

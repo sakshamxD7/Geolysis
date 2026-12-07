@@ -1,0 +1,4731 @@
+[
+  {
+    "parcel_id": "KH-0001",
+    "ulpin_ready_id": "SYN-RJ-91117448-0001",
+    "block": "A1",
+    "owner": "Meera Chand Choudhary",
+    "area_m2": 3285.02,
+    "perimeter_m": 229.65,
+    "confidence_score": 0.9949,
+    "status": "Green",
+    "status_code": "G",
+    "primary_issue": null,
+    "recommended_action": "No action needed. Boundaries and attributes agree across all sources.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "GNSS",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.821,
+    "metrics": {
+      "area_cadastral_m2": 3281.48,
+      "perim_cadastral_m": 229.54,
+      "area_drone_m2": 3285.02,
+      "perim_drone_m": 229.65,
+      "area_harmonized_m2": 3285.02,
+      "perim_harmonized_m": 229.65,
+      "area_municipal_m2": 3327.0,
+      "iou": 0.9681,
+      "hausdorff_m": 0.821,
+      "centroid_offset_m": 0.672,
+      "gnss_fit_m": 0.63,
+      "gnss_drone_fit_m": 0.156,
+      "area_diff_pct": 1.28,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 0.9899,
+      "attribute": 1.0,
+      "source": 1.0,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0,
+      "source_count": 4
+    },
+    "conflicts": [],
+    "municipal_owner": "Meera Chand Choudhary",
+    "municipal_claimed_id": "KH-0001",
+    "municipal_address": "Khasra 1, Block A1",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74511934950473,
+              26.91091400571244
+            ],
+            [
+              75.74514682123431,
+              26.9114491008517
+            ],
+            [
+              75.74456530524054,
+              26.911453333151215
+            ],
+            [
+              75.7445976033286,
+              26.91090559911171
+            ],
+            [
+              75.74511934950473,
+              26.91091400571244
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74512412963384,
+              26.910910414326338
+            ],
+            [
+              75.74515156258519,
+              26.91144573537563
+            ],
+            [
+              75.74457299148197,
+              26.911450611227906
+            ],
+            [
+              75.74460225919474,
+              26.91090148475946
+            ],
+            [
+              75.74512412963384,
+              26.910910414326338
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74511934950473,
+              26.91091400571244
+            ],
+            [
+              75.74514682123431,
+              26.9114491008517
+            ],
+            [
+              75.74456530524054,
+              26.911453333151215
+            ],
+            [
+              75.7445976033286,
+              26.91090559911171
+            ],
+            [
+              75.74511934950473,
+              26.91091400571244
+            ]
+          ]
+        ]
+      },
+      "gnss": [
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7451185,
+            26.9109129
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.744597,
+            26.910905
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7445685,
+            26.911455
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.745147,
+            26.9114491
+          ]
+        }
+      ],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7448764,
+          26.9111731
+        ]
+      }
+    },
+    "overlaps": []
+  },
+  {
+    "parcel_id": "KH-0002",
+    "ulpin_ready_id": "SYN-RJ-91117444-0002",
+    "block": "A1",
+    "owner": "Mohan Ram Sharma",
+    "area_m2": 2060.3,
+    "perimeter_m": 190.09,
+    "confidence_score": 0.95,
+    "status": "Green",
+    "status_code": "G",
+    "primary_issue": null,
+    "recommended_action": "No action needed. Boundaries and attributes agree across all sources.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.794,
+    "metrics": {
+      "area_cadastral_m2": 2066.52,
+      "perim_cadastral_m": 190.1,
+      "area_drone_m2": 2060.3,
+      "perim_drone_m": 190.09,
+      "area_harmonized_m2": 2060.3,
+      "perim_harmonized_m": 190.09,
+      "area_municipal_m2": 2079.0,
+      "iou": 0.9535,
+      "hausdorff_m": 0.794,
+      "centroid_offset_m": 0.705,
+      "gnss_fit_m": null,
+      "gnss_drone_fit_m": null,
+      "area_diff_pct": 0.91,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 1.0,
+      "source": 0.75,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0,
+      "source_count": 3
+    },
+    "conflicts": [],
+    "municipal_owner": "Mohan Ram Sharma",
+    "municipal_claimed_id": "KH-0002",
+    "municipal_address": "Khasra 2, Block A1",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74459607542357,
+              26.910906031496953
+            ],
+            [
+              75.74456499519056,
+              26.911456729410283
+            ],
+            [
+              75.74424142488536,
+              26.91145702688586
+            ],
+            [
+              75.74424550480705,
+              26.91089674790512
+            ],
+            [
+              75.74459607542357,
+              26.910906031496953
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74460225919474,
+              26.91090148475946
+            ],
+            [
+              75.74457299148197,
+              26.911450611227906
+            ],
+            [
+              75.74424604441317,
+              26.911453508601554
+            ],
+            [
+              75.74425039199748,
+              26.910895656810993
+            ],
+            [
+              75.74460225919474,
+              26.91090148475946
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74459607542357,
+              26.910906031496953
+            ],
+            [
+              75.74456499519056,
+              26.911456729410283
+            ],
+            [
+              75.74424142488536,
+              26.91145702688586
+            ],
+            [
+              75.74424550480705,
+              26.91089674790512
+            ],
+            [
+              75.74459607542357,
+              26.910906031496953
+            ]
+          ]
+        ]
+      },
+      "gnss": [],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7444304,
+          26.9111663
+        ]
+      }
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0004",
+        "area_m2": 0.1,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74460225919474,
+                26.91090148475946
+              ],
+              [
+                75.74460225645089,
+                26.910901536240388
+              ],
+              [
+                75.74425039199748,
+                26.910895656810993
+              ],
+              [
+                75.74460225919474,
+                26.91090148475946
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0003",
+    "ulpin_ready_id": "SYN-RJ-91077449-0003",
+    "block": "A1",
+    "owner": "Sunita Yadav",
+    "area_m2": 1640.77,
+    "perimeter_m": 163.66,
+    "confidence_score": 0.9964,
+    "status": "Green",
+    "status_code": "G",
+    "primary_issue": null,
+    "recommended_action": "No action needed. Boundaries and attributes agree across all sources.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "GNSS",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.832,
+    "metrics": {
+      "area_cadastral_m2": 1652.15,
+      "perim_cadastral_m": 164.13,
+      "area_drone_m2": 1640.77,
+      "perim_drone_m": 163.66,
+      "area_harmonized_m2": 1640.77,
+      "perim_harmonized_m": 163.66,
+      "area_municipal_m2": 1664.0,
+      "iou": 0.9574,
+      "hausdorff_m": 0.832,
+      "centroid_offset_m": 0.69,
+      "gnss_fit_m": 0.594,
+      "gnss_drone_fit_m": 0.372,
+      "area_diff_pct": 1.42,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 0.9927,
+      "attribute": 1.0,
+      "source": 1.0,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0,
+      "source_count": 4
+    },
+    "conflicts": [],
+    "municipal_owner": "Sunita Yadav",
+    "municipal_claimed_id": "KH-0003",
+    "municipal_address": "Khasra 3, Block A1",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74509344285443,
+              26.91048225774293
+            ],
+            [
+              75.7451169048855,
+              26.9109097933892
+            ],
+            [
+              75.7447358909593,
+              26.9109067025385
+            ],
+            [
+              75.74476109278687,
+              26.91049775211065
+            ],
+            [
+              75.74509344285443,
+              26.91048225774293
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74510171447005,
+              26.91048280995975
+            ],
+            [
+              75.74512412963384,
+              26.910910414326338
+            ],
+            [
+              75.74474366725941,
+              26.910903898877013
+            ],
+            [
+              75.74476467419088,
+              26.910494112889708
+            ],
+            [
+              75.74510171447005,
+              26.91048280995975
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74509344285443,
+              26.91048225774293
+            ],
+            [
+              75.7451169048855,
+              26.9109097933892
+            ],
+            [
+              75.7447358909593,
+              26.9109067025385
+            ],
+            [
+              75.74476109278687,
+              26.91049775211065
+            ],
+            [
+              75.74509344285443,
+              26.91048225774293
+            ]
+          ]
+        ]
+      },
+      "gnss": [
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7450961,
+            26.9104831
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7447588,
+            26.9104948
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.744738,
+            26.9109059
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7451197,
+            26.9109144
+          ]
+        }
+      ],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7449135,
+          26.9107195
+        ]
+      }
+    },
+    "overlaps": []
+  },
+  {
+    "parcel_id": "KH-0004",
+    "ulpin_ready_id": "SYN-RJ-91077445-0004",
+    "block": "A1",
+    "owner": "Ramdev Khandelwal",
+    "area_m2": 2198.37,
+    "perimeter_m": 188.08,
+    "confidence_score": 0.9942,
+    "status": "Green",
+    "status_code": "G",
+    "primary_issue": null,
+    "recommended_action": "No action needed. Boundaries and attributes agree across all sources.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "GNSS",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.668,
+    "metrics": {
+      "area_cadastral_m2": 2193.89,
+      "perim_cadastral_m": 187.85,
+      "area_drone_m2": 2198.37,
+      "perim_drone_m": 188.08,
+      "area_harmonized_m2": 2198.37,
+      "perim_harmonized_m": 188.08,
+      "area_municipal_m2": 2205.0,
+      "iou": 0.9681,
+      "hausdorff_m": 0.668,
+      "centroid_offset_m": 0.57,
+      "gnss_fit_m": 0.649,
+      "gnss_drone_fit_m": 0.171,
+      "area_diff_pct": 0.3,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 0.9884,
+      "attribute": 1.0,
+      "source": 1.0,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0,
+      "source_count": 4
+    },
+    "conflicts": [],
+    "municipal_owner": "Ramdev Khandelwal",
+    "municipal_claimed_id": "KH-0004",
+    "municipal_address": "Khasra 4, Block A1",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74475911142514,
+              26.9104950721408
+            ],
+            [
+              75.7447397165563,
+              26.910906510824056
+            ],
+            [
+              75.74424385528712,
+              26.91089706356025
+            ],
+            [
+              75.74424681963731,
+              26.910515251978005
+            ],
+            [
+              75.74475911142514,
+              26.9104950721408
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74476467419088,
+              26.910494112889708
+            ],
+            [
+              75.74474366725941,
+              26.910903898877013
+            ],
+            [
+              75.74425039199748,
+              26.910895656810993
+            ],
+            [
+              75.74425295725426,
+              26.910511346505203
+            ],
+            [
+              75.74476467419088,
+              26.910494112889708
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74475911142514,
+              26.9104950721408
+            ],
+            [
+              75.7447397165563,
+              26.910906510824056
+            ],
+            [
+              75.74424385528712,
+              26.91089706356025
+            ],
+            [
+              75.74424681963731,
+              26.910515251978005
+            ],
+            [
+              75.74475911142514,
+              26.9104950721408
+            ]
+          ]
+        ]
+      },
+      "gnss": [
+        {
+          "type": "Point",
+          "coordinates": [
+            75.744758,
+            26.9104962
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7442483,
+            26.9105143
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7442435,
+            26.9108975
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7447376,
+            26.9109049
+          ]
+        }
+      ],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.744515,
+          26.9107138
+        ]
+      }
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0002",
+        "area_m2": 0.1,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74460225919474,
+                26.91090148475946
+              ],
+              [
+                75.74460225645089,
+                26.910901536240388
+              ],
+              [
+                75.74425039199748,
+                26.910895656810993
+              ],
+              [
+                75.74460225919474,
+                26.91090148475946
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0005",
+    "ulpin_ready_id": "SYN-RJ-91007448-0005",
+    "block": "A1",
+    "owner": "Ramesh Saini",
+    "area_m2": 1643.73,
+    "perimeter_m": 164.31,
+    "confidence_score": 0.95,
+    "status": "Green",
+    "status_code": "G",
+    "primary_issue": null,
+    "recommended_action": "No action needed. Boundaries and attributes agree across all sources.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.429,
+    "metrics": {
+      "area_cadastral_m2": 1631.12,
+      "perim_cadastral_m": 163.76,
+      "area_drone_m2": 1643.73,
+      "perim_drone_m": 164.31,
+      "area_harmonized_m2": 1643.73,
+      "perim_harmonized_m": 164.31,
+      "area_municipal_m2": 1657.0,
+      "iou": 0.9768,
+      "hausdorff_m": 0.429,
+      "centroid_offset_m": 0.29,
+      "gnss_fit_m": null,
+      "gnss_drone_fit_m": null,
+      "area_diff_pct": 0.81,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 1.0,
+      "source": 0.75,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0,
+      "source_count": 3
+    },
+    "conflicts": [],
+    "municipal_owner": "Ramesh Saini",
+    "municipal_claimed_id": "KH-0005",
+    "municipal_address": "Khasra 5, Block A1",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7445991690941,
+              26.909854954540997
+            ],
+            [
+              75.74506723363797,
+              26.90985099588728
+            ],
+            [
+              75.74508035287684,
+              26.91016349394097
+            ],
+            [
+              75.74458935499673,
+              26.910165722799167
+            ],
+            [
+              75.7445991690941,
+              26.909854954540997
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74460256939673,
+              26.909852878167626
+            ],
+            [
+              75.74506769817242,
+              26.909851192057797
+            ],
+            [
+              75.74508452964994,
+              26.91016004116387
+            ],
+            [
+              75.74459202876935,
+              26.910163424550714
+            ],
+            [
+              75.74460256939673,
+              26.909852878167626
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7445991690941,
+              26.909854954540997
+            ],
+            [
+              75.74506723363797,
+              26.90985099588728
+            ],
+            [
+              75.74508035287684,
+              26.91016349394097
+            ],
+            [
+              75.74458935499673,
+              26.910165722799167
+            ],
+            [
+              75.7445991690941,
+              26.909854954540997
+            ]
+          ]
+        ]
+      },
+      "gnss": [],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7448176,
+          26.909989
+        ]
+      }
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0019",
+        "area_m2": 0.12,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74508452964994,
+                26.91016004116387
+              ],
+              [
+                75.7450844572913,
+                26.910160041661086
+              ],
+              [
+                75.74506769817242,
+                26.909851192057797
+              ],
+              [
+                75.74508452964994,
+                26.91016004116387
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0006",
+    "ulpin_ready_id": "SYN-RJ-91037448-0006",
+    "block": "A1",
+    "owner": "Savitri Ram Sharma",
+    "area_m2": 1846.12,
+    "perimeter_m": 174.0,
+    "confidence_score": 0.95,
+    "status": "Green",
+    "status_code": "G",
+    "primary_issue": null,
+    "recommended_action": "No action needed. Boundaries and attributes agree across all sources.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.692,
+    "metrics": {
+      "area_cadastral_m2": 1839.44,
+      "perim_cadastral_m": 173.84,
+      "area_drone_m2": 1846.12,
+      "perim_drone_m": 174.0,
+      "area_harmonized_m2": 1846.12,
+      "perim_harmonized_m": 174.0,
+      "area_municipal_m2": 1827.0,
+      "iou": 0.9714,
+      "hausdorff_m": 0.692,
+      "centroid_offset_m": 0.461,
+      "gnss_fit_m": null,
+      "gnss_drone_fit_m": null,
+      "area_diff_pct": 1.04,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 1.0,
+      "source": 0.75,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0,
+      "source_count": 3
+    },
+    "conflicts": [],
+    "municipal_owner": "Savitri Ram Sharma",
+    "municipal_claimed_id": "KH-0006",
+    "municipal_address": "Khasra 6, Block A1",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74458750011526,
+              26.91016389984412
+            ],
+            [
+              75.74507755078486,
+              26.91016005090442
+            ],
+            [
+              75.74509654547603,
+              26.910488525037216
+            ],
+            [
+              75.74457624971095,
+              26.91049981032985
+            ],
+            [
+              75.74458750011526,
+              26.91016389984412
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74459202876935,
+              26.910163424550714
+            ],
+            [
+              75.74508452964994,
+              26.91016004116387
+            ],
+            [
+              75.74510171447005,
+              26.91048280995975
+            ],
+            [
+              75.74458032160173,
+              26.9105003215252
+            ],
+            [
+              75.74459202876935,
+              26.910163424550714
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74458750011526,
+              26.91016389984412
+            ],
+            [
+              75.74507755078486,
+              26.91016005090442
+            ],
+            [
+              75.74509654547603,
+              26.910488525037216
+            ],
+            [
+              75.74457624971095,
+              26.91049981032985
+            ],
+            [
+              75.74458750011526,
+              26.91016389984412
+            ]
+          ]
+        ]
+      },
+      "gnss": [],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7448223,
+          26.9103252
+        ]
+      }
+    },
+    "overlaps": []
+  },
+  {
+    "parcel_id": "KH-0007",
+    "ulpin_ready_id": "SYN-RJ-91017444-0007",
+    "block": "A1",
+    "owner": "Savitri Singh Gurjar",
+    "area_m2": 2415.78,
+    "perimeter_m": 211.69,
+    "confidence_score": 0.95,
+    "status": "Green",
+    "status_code": "G",
+    "primary_issue": null,
+    "recommended_action": "No action needed. Boundaries and attributes agree across all sources.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.685,
+    "metrics": {
+      "area_cadastral_m2": 2415.68,
+      "perim_cadastral_m": 211.46,
+      "area_drone_m2": 2415.78,
+      "perim_drone_m": 211.69,
+      "area_harmonized_m2": 2415.78,
+      "perim_harmonized_m": 211.69,
+      "area_municipal_m2": 2399.0,
+      "iou": 0.9696,
+      "hausdorff_m": 0.685,
+      "centroid_offset_m": 0.53,
+      "gnss_fit_m": null,
+      "gnss_drone_fit_m": null,
+      "area_diff_pct": 0.69,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 1.0,
+      "source": 0.75,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0,
+      "source_count": 3
+    },
+    "conflicts": [],
+    "municipal_owner": "Savitri Singh Gurjar",
+    "municipal_claimed_id": "KH-0007",
+    "municipal_address": "Khasra 7, Block A1",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74459612871395,
+              26.90985509696922
+            ],
+            [
+              75.74457750109144,
+              26.910501744806325
+            ],
+            [
+              75.74424943447346,
+              26.910516249360423
+            ],
+            [
+              75.74425254632455,
+              26.909854416536152
+            ],
+            [
+              75.74459612871395,
+              26.90985509696922
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74460256939673,
+              26.909852878167626
+            ],
+            [
+              75.74458032160173,
+              26.9105003215252
+            ],
+            [
+              75.74425295725426,
+              26.910511346505203
+            ],
+            [
+              75.74425631111063,
+              26.909854170986286
+            ],
+            [
+              75.74460256939673,
+              26.909852878167626
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74459612871395,
+              26.90985509696922
+            ],
+            [
+              75.74457750109144,
+              26.910501744806325
+            ],
+            [
+              75.74424943447346,
+              26.910516249360423
+            ],
+            [
+              75.74425254632455,
+              26.909854416536152
+            ],
+            [
+              75.74459612871395,
+              26.90985509696922
+            ]
+          ]
+        ]
+      },
+      "gnss": [],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7444375,
+          26.9101833
+        ]
+      }
+    },
+    "overlaps": []
+  },
+  {
+    "parcel_id": "KH-0008",
+    "ulpin_ready_id": "SYN-RJ-91067462-0008",
+    "block": "A1",
+    "owner": "Ramdev Jat",
+    "area_m2": 1773.58,
+    "perimeter_m": 174.29,
+    "confidence_score": 1.0,
+    "status": "Green",
+    "status_code": "G",
+    "primary_issue": null,
+    "recommended_action": "No action needed. Boundaries and attributes agree across all sources.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "GNSS",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.814,
+    "metrics": {
+      "area_cadastral_m2": 1763.6,
+      "perim_cadastral_m": 173.91,
+      "area_drone_m2": 1773.58,
+      "perim_drone_m": 174.29,
+      "area_harmonized_m2": 1773.58,
+      "perim_harmonized_m": 174.29,
+      "area_municipal_m2": 1752.0,
+      "iou": 0.9719,
+      "hausdorff_m": 0.814,
+      "centroid_offset_m": 0.691,
+      "gnss_fit_m": 0.443,
+      "gnss_drone_fit_m": 0.37,
+      "area_diff_pct": 1.22,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 1.0,
+      "source": 1.0,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0,
+      "source_count": 4
+    },
+    "conflicts": [],
+    "municipal_owner": "Ramdev Jat",
+    "municipal_claimed_id": "KH-0008",
+    "municipal_address": "Khasra 8, Block A1",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74592547489775,
+              26.91053532965002
+            ],
+            [
+              75.74647403786399,
+              26.91054991840711
+            ],
+            [
+              75.74647748160905,
+              26.910839210608174
+            ],
+            [
+              75.74592432004714,
+              26.910831525709934
+            ],
+            [
+              75.74592547489775,
+              26.91053532965002
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74593178283175,
+              26.910537426995013
+            ],
+            [
+              75.74648220100687,
+              26.91054928841498
+            ],
+            [
+              75.74648131284125,
+              26.910839876500958
+            ],
+            [
+              75.74593005352106,
+              26.91082895848171
+            ],
+            [
+              75.74593178283175,
+              26.910537426995013
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74592547489775,
+              26.91053532965002
+            ],
+            [
+              75.74647403786399,
+              26.91054991840711
+            ],
+            [
+              75.74647748160905,
+              26.910839210608174
+            ],
+            [
+              75.74592432004714,
+              26.910831525709934
+            ],
+            [
+              75.74592547489775,
+              26.91053532965002
+            ]
+          ]
+        ]
+      },
+      "gnss": [
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7459293,
+            26.9105379
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7459237,
+            26.9108274
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7464767,
+            26.9108398
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7464782,
+            26.9105485
+          ]
+        }
+      ],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7461778,
+          26.9107049
+        ]
+      }
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0017",
+        "area_m2": 0.09,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74593178283175,
+                26.910537426995013
+              ],
+              [
+                75.74611346716868,
+                26.910541342499865
+              ],
+              [
+                75.7461134630192,
+                26.910541387502775
+              ],
+              [
+                75.74593178254578,
+                26.91053747520322
+              ],
+              [
+                75.74593178283175,
+                26.910537426995013
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "other_parcel_id": "KH-0018",
+        "area_m2": 0.09,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74611346716868,
+                26.910541342499865
+              ],
+              [
+                75.74648220100687,
+                26.91054928841498
+              ],
+              [
+                75.7461134630192,
+                26.910541387502775
+              ],
+              [
+                75.74611346716868,
+                26.910541342499865
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0009",
+    "ulpin_ready_id": "SYN-RJ-91097461-0009",
+    "block": "A1",
+    "owner": "Dinesh Kumawat",
+    "area_m2": 1486.54,
+    "perimeter_m": 164.1,
+    "confidence_score": 0.95,
+    "status": "Green",
+    "status_code": "G",
+    "primary_issue": null,
+    "recommended_action": "No action needed. Boundaries and attributes agree across all sources.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.861,
+    "metrics": {
+      "area_cadastral_m2": 1487.14,
+      "perim_cadastral_m": 163.98,
+      "area_drone_m2": 1486.54,
+      "perim_drone_m": 164.1,
+      "area_harmonized_m2": 1486.54,
+      "perim_harmonized_m": 164.1,
+      "area_municipal_m2": 1498.0,
+      "iou": 0.9695,
+      "hausdorff_m": 0.861,
+      "centroid_offset_m": 0.546,
+      "gnss_fit_m": null,
+      "gnss_drone_fit_m": null,
+      "area_diff_pct": 0.77,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 1.0,
+      "source": 0.75,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0,
+      "source_count": 3
+    },
+    "conflicts": [],
+    "municipal_owner": "Dinesh Kumawat",
+    "municipal_claimed_id": "KH-0009",
+    "municipal_address": "Khasra 9, Block A1",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74592427301869,
+              26.91083203154064
+            ],
+            [
+              75.74647773542016,
+              26.910837990452055
+            ],
+            [
+              75.74647230194927,
+              26.911065287412736
+            ],
+            [
+              75.74591960797217,
+              26.91109366791767
+            ],
+            [
+              75.74592427301869,
+              26.91083203154064
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74593005352106,
+              26.91082895848171
+            ],
+            [
+              75.74648131284125,
+              26.910839876500958
+            ],
+            [
+              75.74648046661383,
+              26.911064883118485
+            ],
+            [
+              75.74592827172557,
+              26.91109411870289
+            ],
+            [
+              75.74593005352106,
+              26.91082895848171
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74592427301869,
+              26.91083203154064
+            ],
+            [
+              75.74647773542016,
+              26.910837990452055
+            ],
+            [
+              75.74647230194927,
+              26.911065287412736
+            ],
+            [
+              75.74591960797217,
+              26.91109366791767
+            ],
+            [
+              75.74592427301869,
+              26.91083203154064
+            ]
+          ]
+        ]
+      },
+      "gnss": [],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7461743,
+          26.9109425
+        ]
+      }
+    },
+    "overlaps": []
+  },
+  {
+    "parcel_id": "KH-0010",
+    "ulpin_ready_id": "SYN-RJ-91127462-0010",
+    "block": "A1",
+    "owner": "Laxmi Ram Bairwa",
+    "area_m2": 2187.94,
+    "perimeter_m": 189.76,
+    "confidence_score": 1.0,
+    "status": "Green",
+    "status_code": "G",
+    "primary_issue": null,
+    "recommended_action": "No action needed. Boundaries and attributes agree across all sources.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "GNSS",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.744,
+    "metrics": {
+      "area_cadastral_m2": 2175.51,
+      "perim_cadastral_m": 189.15,
+      "area_drone_m2": 2187.94,
+      "perim_drone_m": 189.76,
+      "area_harmonized_m2": 2187.94,
+      "perim_harmonized_m": 189.76,
+      "area_municipal_m2": 2162.0,
+      "iou": 0.9789,
+      "hausdorff_m": 0.744,
+      "centroid_offset_m": 0.489,
+      "gnss_fit_m": 0.474,
+      "gnss_drone_fit_m": 0.408,
+      "area_diff_pct": 1.19,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 1.0,
+      "source": 1.0,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0,
+      "source_count": 4
+    },
+    "conflicts": [],
+    "municipal_owner": "Laxmi Ram Bairwa",
+    "municipal_claimed_id": "KH-0010",
+    "municipal_address": "Khasra 10, Block A1",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7459207799291,
+              26.91109423953479
+            ],
+            [
+              75.74647964717555,
+              26.911064318670643
+            ],
+            [
+              75.74647161232092,
+              26.91143657798536
+            ],
+            [
+              75.74592035712712,
+              26.91143898565466
+            ],
+            [
+              75.7459207799291,
+              26.91109423953479
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74592827172557,
+              26.91109411870289
+            ],
+            [
+              75.74648046661383,
+              26.911064883118485
+            ],
+            [
+              75.74647885467017,
+              26.911435275741496
+            ],
+            [
+              75.74592572908364,
+              26.91143963439459
+            ],
+            [
+              75.74592827172557,
+              26.91109411870289
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7459207799291,
+              26.91109423953479
+            ],
+            [
+              75.74647964717555,
+              26.911064318670643
+            ],
+            [
+              75.74647161232092,
+              26.91143657798536
+            ],
+            [
+              75.74592035712712,
+              26.91143898565466
+            ],
+            [
+              75.7459207799291,
+              26.91109423953479
+            ]
+          ]
+        ]
+      },
+      "gnss": [
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7459229,
+            26.9110939
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7459211,
+            26.9114405
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7464777,
+            26.9114323
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.746475,
+            26.9110649
+          ]
+        }
+      ],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7462073,
+          26.9112641
+        ]
+      }
+    },
+    "overlaps": []
+  },
+  {
+    "parcel_id": "KH-0014",
+    "ulpin_ready_id": "SYN-RJ-91117457-0014",
+    "block": "A1",
+    "owner": "Mohan Choudhary",
+    "area_m2": 2574.01,
+    "perimeter_m": 206.2,
+    "confidence_score": 0.5972,
+    "status": "Red",
+    "status_code": "R",
+    "primary_issue": "Area mismatch",
+    "recommended_action": "Municipal area differs from the surveyed area. Verify on site, then update the property record.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.755,
+    "metrics": {
+      "area_cadastral_m2": 2600.28,
+      "perim_cadastral_m": 207.21,
+      "area_drone_m2": 2574.01,
+      "perim_drone_m": 206.2,
+      "area_harmonized_m2": 2574.01,
+      "perim_harmonized_m": 206.2,
+      "area_municipal_m2": 2046.0,
+      "iou": 0.9682,
+      "hausdorff_m": 0.755,
+      "centroid_offset_m": 0.537,
+      "gnss_fit_m": null,
+      "gnss_drone_fit_m": null,
+      "area_diff_pct": 20.51,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 0.5573,
+      "source": 0.75,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.22,
+      "source_count": 3
+    },
+    "conflicts": [
+      {
+        "kind": "area",
+        "conflict_type": "attribute_mismatch",
+        "label": "Area mismatch",
+        "severity": "major",
+        "penalty": 0.22,
+        "detail": "Municipal area 2,046 m\u00b2 vs surveyed 2,574 m\u00b2 (20.5%)",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": "Mohan Choudhary",
+    "municipal_claimed_id": "KH-0014",
+    "municipal_address": "Khasra 14, Block A1",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74549585967318,
+              26.911442572765036
+            ],
+            [
+              75.74549143994743,
+              26.910893967110226
+            ],
+            [
+              75.74592227987037,
+              26.910888847848515
+            ],
+            [
+              75.74591956976309,
+              26.911435640331927
+            ],
+            [
+              75.74549585967318,
+              26.911442572765036
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74549995079316,
+              26.91144293937962
+            ],
+            [
+              75.74549566892418,
+              26.91089079392139
+            ],
+            [
+              75.7459296514385,
+              26.91089188754103
+            ],
+            [
+              75.74592572908364,
+              26.91143963439459
+            ],
+            [
+              75.74549995079316,
+              26.91144293937962
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74549585967318,
+              26.911442572765036
+            ],
+            [
+              75.74549143994743,
+              26.910893967110226
+            ],
+            [
+              75.74592227987037,
+              26.910888847848515
+            ],
+            [
+              75.74591956976309,
+              26.911435640331927
+            ],
+            [
+              75.74549585967318,
+              26.911442572765036
+            ]
+          ]
+        ]
+      },
+      "gnss": [],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7456927,
+          26.9111463
+        ]
+      }
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0011",
+        "area_m2": 0.06,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74559411169562,
+                26.910891095707388
+              ],
+              [
+                75.7454956693838,
+                26.910890853191813
+              ],
+              [
+                75.74549566892418,
+                26.91089079392139
+              ],
+              [
+                75.7455941150694,
+                26.91089104211897
+              ],
+              [
+                75.74559411169562,
+                26.910891095707388
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "other_parcel_id": "KH-0012",
+        "area_m2": 0.1,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74559411169562,
+                26.910891095707388
+              ],
+              [
+                75.7455941150694,
+                26.91089104211897
+              ],
+              [
+                75.7459296514385,
+                26.91089188754103
+              ],
+              [
+                75.74559411169562,
+                26.910891095707388
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0017",
+    "ulpin_ready_id": "SYN-RJ-91037459-0017",
+    "block": "A1",
+    "owner": "Narayan Rathore",
+    "area_m2": 1646.11,
+    "perimeter_m": 162.37,
+    "confidence_score": 0.794,
+    "status": "Yellow",
+    "status_code": "Y",
+    "primary_issue": "Survey no. mismatch",
+    "recommended_action": "The municipal record cites KH-0017/2, which does not match this parcel. Reconcile the sub-division entry.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.867,
+    "metrics": {
+      "area_cadastral_m2": 1638.9,
+      "perim_cadastral_m": 162.02,
+      "area_drone_m2": 1646.11,
+      "perim_drone_m": 162.37,
+      "area_harmonized_m2": 1646.11,
+      "perim_harmonized_m": 162.37,
+      "area_municipal_m2": 1635.0,
+      "iou": 0.9647,
+      "hausdorff_m": 0.867,
+      "centroid_offset_m": 0.632,
+      "gnss_fit_m": null,
+      "gnss_drone_fit_m": null,
+      "area_diff_pct": 0.67,
+      "owner_similarity": 1.0,
+      "id_mismatch": "KH-0017/2"
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 0.88,
+      "source": 0.75,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.12,
+      "source_count": 3
+    },
+    "conflicts": [
+      {
+        "kind": "id",
+        "conflict_type": "attribute_mismatch",
+        "label": "Survey no. mismatch",
+        "severity": "minor",
+        "penalty": 0.12,
+        "detail": "Municipal record cites KH-0017/2, joined by location",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": "Narayan Rathore",
+    "municipal_claimed_id": "KH-0017/2",
+    "municipal_address": "Khasra 17, Block A1",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7457067736001,
+              26.910535744502067
+            ],
+            [
+              75.74572012691402,
+              26.910172476286395
+            ],
+            [
+              75.74613881928816,
+              26.91017660229444
+            ],
+            [
+              75.74610873538552,
+              26.91054223405497
+            ],
+            [
+              75.7457067736001,
+              26.910535744502067
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74571486113871,
+              26.91053280372016
+            ],
+            [
+              75.74572321955027,
+              26.910172622462074
+            ],
+            [
+              75.7461470127566,
+              26.910177525021712
+            ],
+            [
+              75.7461134630192,
+              26.910541387502775
+            ],
+            [
+              75.74571486113871,
+              26.91053280372016
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7457067736001,
+              26.910535744502067
+            ],
+            [
+              75.74572012691402,
+              26.910172476286395
+            ],
+            [
+              75.74613881928816,
+              26.91017660229444
+            ],
+            [
+              75.74610873538552,
+              26.91054223405497
+            ],
+            [
+              75.7457067736001,
+              26.910535744502067
+            ]
+          ]
+        ]
+      },
+      "gnss": [],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7458972,
+          26.9103366
+        ]
+      }
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0008",
+        "area_m2": 0.09,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74593178283175,
+                26.910537426995013
+              ],
+              [
+                75.74611346716868,
+                26.910541342499865
+              ],
+              [
+                75.7461134630192,
+                26.910541387502775
+              ],
+              [
+                75.74593178254578,
+                26.91053747520322
+              ],
+              [
+                75.74593178283175,
+                26.910537426995013
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "other_parcel_id": "KH-0012",
+        "area_m2": 0.05,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74593178283175,
+                26.910537426995013
+              ],
+              [
+                75.74593178254187,
+                26.910537475203135
+              ],
+              [
+                75.74573664593836,
+                26.91053327287899
+              ],
+              [
+                75.74593178283175,
+                26.910537426995013
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0028",
+    "ulpin_ready_id": "SYN-RJ-91007468-0028",
+    "block": "A2",
+    "owner": "Narayan Sharma",
+    "area_m2": 1724.74,
+    "perimeter_m": 167.94,
+    "confidence_score": 0.8675,
+    "status": "Yellow",
+    "status_code": "Y",
+    "primary_issue": "Owner mismatch",
+    "recommended_action": "Owner name differs between the cadastral and municipal records. Check against the mutation register.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "GNSS",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.568,
+    "metrics": {
+      "area_cadastral_m2": 1725.67,
+      "perim_cadastral_m": 167.91,
+      "area_drone_m2": 1724.74,
+      "perim_drone_m": 167.94,
+      "area_harmonized_m2": 1724.74,
+      "perim_harmonized_m": 167.94,
+      "area_municipal_m2": 1736.0,
+      "iou": 0.9755,
+      "hausdorff_m": 0.568,
+      "centroid_offset_m": 0.445,
+      "gnss_fit_m": 0.397,
+      "gnss_drone_fit_m": 0.233,
+      "area_diff_pct": 0.65,
+      "owner_similarity": 0.333,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 0.825,
+      "source": 1.0,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.08,
+      "source_count": 4
+    },
+    "conflicts": [
+      {
+        "kind": "owner",
+        "conflict_type": "attribute_mismatch",
+        "label": "Owner mismatch",
+        "severity": "minor",
+        "penalty": 0.08,
+        "detail": "Cadastral \"Narayan Sharma\" vs municipal \"Mohan Sharma\"",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": "Mohan Sharma",
+    "municipal_claimed_id": "KH-0028",
+    "municipal_address": "Khasra 28, Block A2",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74655551723214,
+              26.90985611766881
+            ],
+            [
+              75.74702963874266,
+              26.909852878859144
+            ],
+            [
+              75.74705568755562,
+              26.910165922163177
+            ],
+            [
+              75.74656304686087,
+              26.910190890694334
+            ],
+            [
+              75.74655551723214,
+              26.90985611766881
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74655917913805,
+              26.90985707335948
+            ],
+            [
+              75.74703287889125,
+              26.909854017333846
+            ],
+            [
+              75.74705854665474,
+              26.910170366994137
+            ],
+            [
+              75.74656777803968,
+              26.9101905858037
+            ],
+            [
+              75.74655917913805,
+              26.90985707335948
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74655551723214,
+              26.90985611766881
+            ],
+            [
+              75.74702963874266,
+              26.909852878859144
+            ],
+            [
+              75.74705568755562,
+              26.910165922163177
+            ],
+            [
+              75.74656304686087,
+              26.910190890694334
+            ],
+            [
+              75.74655551723214,
+              26.90985611766881
+            ]
+          ]
+        ]
+      },
+      "gnss": [
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7465559,
+            26.9098556
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7465651,
+            26.9101919
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7470545,
+            26.9101689
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7470281,
+            26.909855
+          ]
+        }
+      ],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7468022,
+          26.9100276
+        ]
+      }
+    },
+    "overlaps": []
+  },
+  {
+    "parcel_id": "KH-0031",
+    "ulpin_ready_id": "SYN-RJ-91137484-0031",
+    "block": "A2",
+    "owner": "Narayan Ram Jat",
+    "area_m2": 1967.56,
+    "perimeter_m": 183.95,
+    "confidence_score": 0.8186,
+    "status": "Yellow",
+    "status_code": "Y",
+    "primary_issue": "Boundary deviation",
+    "recommended_action": "Two geometry sources disagree. Schedule a GNSS check of corner points.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "Municipal"
+    ],
+    "hausdorff_m": 3.09,
+    "metrics": {
+      "area_cadastral_m2": 1968.94,
+      "perim_cadastral_m": 183.91,
+      "area_drone_m2": 1967.56,
+      "perim_drone_m": 183.95,
+      "area_harmonized_m2": 1967.56,
+      "perim_harmonized_m": 183.95,
+      "area_municipal_m2": 1958.0,
+      "iou": 0.8409,
+      "hausdorff_m": 3.09,
+      "centroid_offset_m": 3.0,
+      "gnss_fit_m": null,
+      "gnss_drone_fit_m": null,
+      "area_diff_pct": 0.49,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 0.9771,
+      "attribute": 1.0,
+      "source": 0.75,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.12,
+      "source_count": 3
+    },
+    "conflicts": [
+      {
+        "kind": "dev",
+        "conflict_type": "boundary_deviation",
+        "label": "Boundary deviation",
+        "severity": "minor",
+        "penalty": 0.12,
+        "detail": "Cadastral and drone boundaries differ by 3.1 m",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": "Narayan Ram Jat",
+    "municipal_claimed_id": "KH-0031",
+    "municipal_address": "Khasra 31, Block A2",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74820186808832,
+              26.911142732168514
+            ],
+            [
+              75.74878545653685,
+              26.911129328306675
+            ],
+            [
+              75.74878918965065,
+              26.911438679575216
+            ],
+            [
+              75.74820241892006,
+              26.911444697173273
+            ],
+            [
+              75.74820186808832,
+              26.911142732168514
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74817330178848,
+              26.911155595314625
+            ],
+            [
+              75.74875803040176,
+              26.91114251054073
+            ],
+            [
+              75.74876185913553,
+              26.91145415447913
+            ],
+            [
+              75.74817822761784,
+              26.911456697510587
+            ],
+            [
+              75.74817330178848,
+              26.911155595314625
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74820186808832,
+              26.911142732168514
+            ],
+            [
+              75.74878545653685,
+              26.911129328306675
+            ],
+            [
+              75.74878918965065,
+              26.911438679575216
+            ],
+            [
+              75.74820241892006,
+              26.911444697173273
+            ],
+            [
+              75.74820186808832,
+              26.911142732168514
+            ]
+          ]
+        ]
+      },
+      "gnss": [],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7484691,
+          26.9112938
+        ]
+      }
+    },
+    "overlaps": []
+  },
+  {
+    "parcel_id": "KH-0036",
+    "ulpin_ready_id": "SYN-RJ-91007480-0036",
+    "block": "A2",
+    "owner": "Santosh Khandelwal",
+    "area_m2": 1862.38,
+    "perimeter_m": 173.69,
+    "confidence_score": 0.67,
+    "status": "Yellow",
+    "status_code": "Y",
+    "primary_issue": "Missing municipal record",
+    "recommended_action": "No municipal property record was found for this parcel. Confirm assessment status with the local body.",
+    "sources": [
+      "Cadastral",
+      "Drone"
+    ],
+    "hausdorff_m": 0.4,
+    "metrics": {
+      "area_cadastral_m2": 1864.0,
+      "perim_cadastral_m": 173.86,
+      "area_drone_m2": 1862.38,
+      "perim_drone_m": 173.69,
+      "area_harmonized_m2": 1862.38,
+      "perim_harmonized_m": 173.69,
+      "area_municipal_m2": null,
+      "iou": 0.9816,
+      "hausdorff_m": 0.4,
+      "centroid_offset_m": 0.314,
+      "gnss_fit_m": null,
+      "gnss_drone_fit_m": null,
+      "area_diff_pct": null,
+      "owner_similarity": null,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 0.5,
+      "source": 0.5,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.08,
+      "source_count": 2
+    },
+    "conflicts": [
+      {
+        "kind": "missing",
+        "conflict_type": "attribute_mismatch",
+        "label": "Missing municipal record",
+        "severity": "minor",
+        "penalty": 0.08,
+        "detail": "No municipal record joined to this parcel",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": null,
+    "municipal_claimed_id": null,
+    "municipal_address": null,
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74776528286527,
+              26.90984657450934
+            ],
+            [
+              75.74823298899037,
+              26.909843293406965
+            ],
+            [
+              75.74826650099172,
+              26.910204841803992
+            ],
+            [
+              75.74777467441679,
+              26.910191331832067
+            ],
+            [
+              75.74776528286527,
+              26.90984657450934
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74776693190839,
+              26.909849247167916
+            ],
+            [
+              75.74823590701116,
+              26.90984597739211
+            ],
+            [
+              75.74826981766607,
+              26.91020689169789
+            ],
+            [
+              75.74777450643478,
+              26.91019182024734
+            ],
+            [
+              75.74776693190839,
+              26.909849247167916
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74776528286527,
+              26.90984657450934
+            ],
+            [
+              75.74823298899037,
+              26.909843293406965
+            ],
+            [
+              75.74826650099172,
+              26.910204841803992
+            ],
+            [
+              75.74777467441679,
+              26.910191331832067
+            ],
+            [
+              75.74776528286527,
+              26.90984657450934
+            ]
+          ]
+        ]
+      },
+      "gnss": [],
+      "municipal_pin": null
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0035",
+        "area_m2": 0.23,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74826970277445,
+                26.910206888202143
+              ],
+              [
+                75.74823590701116,
+                26.90984597739211
+              ],
+              [
+                75.74826981766607,
+                26.91020689169789
+              ],
+              [
+                75.74826970277445,
+                26.910206888202143
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0039",
+    "ulpin_ready_id": "SYN-RJ-91087491-0039",
+    "block": "A3",
+    "owner": "Bhagwan Kumar Gurjar",
+    "area_m2": 2484.28,
+    "perimeter_m": 199.59,
+    "confidence_score": 0.8576,
+    "status": "Yellow",
+    "status_code": "Y",
+    "primary_issue": "Area mismatch",
+    "recommended_action": "Municipal area differs from the surveyed area. Verify on site, then update the property record.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "GNSS",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.572,
+    "metrics": {
+      "area_cadastral_m2": 2511.13,
+      "perim_cadastral_m": 200.65,
+      "area_drone_m2": 2484.28,
+      "perim_drone_m": 199.59,
+      "area_harmonized_m2": 2484.28,
+      "perim_harmonized_m": 199.59,
+      "area_municipal_m2": 2750.0,
+      "iou": 0.9799,
+      "hausdorff_m": 0.572,
+      "centroid_offset_m": 0.415,
+      "gnss_fit_m": 0.466,
+      "gnss_drone_fit_m": 0.237,
+      "area_diff_pct": 10.7,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 0.792,
+      "source": 1.0,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.08,
+      "source_count": 4
+    },
+    "conflicts": [
+      {
+        "kind": "area",
+        "conflict_type": "attribute_mismatch",
+        "label": "Area mismatch",
+        "severity": "minor",
+        "penalty": 0.08,
+        "detail": "Municipal area 2,750 m\u00b2 vs surveyed 2,484 m\u00b2 (10.7%)",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": "Bhagwan Kumar Gurjar",
+    "municipal_claimed_id": "KH-0039",
+    "municipal_address": "Khasra 39, Block A3",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74890145213914,
+              26.910642749459317
+            ],
+            [
+              75.74941946529523,
+              26.910670119306918
+            ],
+            [
+              75.74940241580488,
+              26.911089508830184
+            ],
+            [
+              75.74890867613124,
+              26.911116315136766
+            ],
+            [
+              75.74890145213914,
+              26.910642749459317
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74890313214651,
+              26.910645530278522
+            ],
+            [
+              75.74942101183282,
+              26.91067098683899
+            ],
+            [
+              75.74940540503889,
+              26.91109381749684
+            ],
+            [
+              75.74890690589345,
+              26.911121226866108
+            ],
+            [
+              75.74890313214651,
+              26.910645530278522
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74890145213914,
+              26.910642749459317
+            ],
+            [
+              75.74941946529523,
+              26.910670119306918
+            ],
+            [
+              75.74940241580488,
+              26.911089508830184
+            ],
+            [
+              75.74890867613124,
+              26.911116315136766
+            ],
+            [
+              75.74890145213914,
+              26.910642749459317
+            ]
+          ]
+        ]
+      },
+      "gnss": [
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7489002,
+            26.910643
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7489067,
+            26.9111161
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.749406,
+            26.9110898
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7494177,
+            26.9106683
+          ]
+        }
+      ],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7491419,
+          26.910863
+        ]
+      }
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0038",
+        "area_m2": 0.09,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74940536525094,
+                26.911093819684602
+              ],
+              [
+                75.74942101183282,
+                26.91067098683899
+              ],
+              [
+                75.74940540503889,
+                26.91109381749684
+              ],
+              [
+                75.74940536525094,
+                26.911093819684602
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "other_parcel_id": "KH-0043",
+        "area_m2": 0.16,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74890313214651,
+                26.910645530278522
+              ],
+              [
+                75.74937544642302,
+                26.91066874713182
+              ],
+              [
+                75.74937544792867,
+                26.91066880909086
+              ],
+              [
+                75.74890313214651,
+                26.910645530278522
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0041",
+    "ulpin_ready_id": "SYN-RJ-91047495-0041",
+    "block": "A3",
+    "owner": "Lakhan Prajapat",
+    "area_m2": 2053.73,
+    "perimeter_m": 183.73,
+    "confidence_score": 0.844,
+    "status": "Yellow",
+    "status_code": "Y",
+    "primary_issue": "Survey no. mismatch",
+    "recommended_action": "The municipal record cites KH-0041/1, which does not match this parcel. Reconcile the sub-division entry.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "GNSS",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.44,
+    "metrics": {
+      "area_cadastral_m2": 2061.24,
+      "perim_cadastral_m": 184.03,
+      "area_drone_m2": 2053.73,
+      "perim_drone_m": 183.73,
+      "area_harmonized_m2": 2053.73,
+      "perim_harmonized_m": 183.73,
+      "area_municipal_m2": 2032.0,
+      "iou": 0.9777,
+      "hausdorff_m": 0.44,
+      "centroid_offset_m": 0.363,
+      "gnss_fit_m": 0.361,
+      "gnss_drone_fit_m": 0.212,
+      "area_diff_pct": 1.06,
+      "owner_similarity": 1.0,
+      "id_mismatch": "KH-0041/1"
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 0.88,
+      "source": 1.0,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.12,
+      "source_count": 4
+    },
+    "conflicts": [
+      {
+        "kind": "id",
+        "conflict_type": "attribute_mismatch",
+        "label": "Survey no. mismatch",
+        "severity": "minor",
+        "penalty": 0.12,
+        "detail": "Municipal record cites KH-0041/1, joined by location",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": "Lakhan Prajapat",
+    "municipal_claimed_id": "KH-0041/1",
+    "municipal_address": "Khasra 41, Block A3",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74975879003287,
+              26.91020131362107
+            ],
+            [
+              75.7497567388514,
+              26.910683478232404
+            ],
+            [
+              75.74937352788703,
+              26.910664756568025
+            ],
+            [
+              75.74936407577927,
+              26.91018651707628
+            ],
+            [
+              75.74975879003287,
+              26.91020131362107
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74976320284931,
+              26.910204648699015
+            ],
+            [
+              75.7497560495084,
+              26.910687364040335
+            ],
+            [
+              75.74937544792867,
+              26.91066880909086
+            ],
+            [
+              75.74936368877127,
+              26.910190437391222
+            ],
+            [
+              75.74976320284931,
+              26.910204648699015
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74975879003287,
+              26.91020131362107
+            ],
+            [
+              75.7497567388514,
+              26.910683478232404
+            ],
+            [
+              75.74937352788703,
+              26.910664756568025
+            ],
+            [
+              75.74936407577927,
+              26.91018651707628
+            ],
+            [
+              75.74975879003287,
+              26.91020131362107
+            ]
+          ]
+        ]
+      },
+      "gnss": [
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7497628,
+            26.9102015
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7493626,
+            26.9101873
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7493732,
+            26.910665
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7497575,
+            26.9106855
+          ]
+        }
+      ],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7495504,
+          26.9104444
+        ]
+      }
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0038",
+        "area_m2": 0.08,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74942101183282,
+                26.91067098683899
+              ],
+              [
+                75.7497560495084,
+                26.910687364040335
+              ],
+              [
+                75.74942101022157,
+                26.910671030381607
+              ],
+              [
+                75.74942101183282,
+                26.91067098683899
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "other_parcel_id": "KH-0042",
+        "area_m2": 0.09,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74936999243742,
+                26.91044687621836
+              ],
+              [
+                75.74936368877127,
+                26.910190437391222
+              ],
+              [
+                75.74937005488414,
+                26.910446878165065
+              ],
+              [
+                75.74936999243742,
+                26.91044687621836
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "other_parcel_id": "KH-0043",
+        "area_m2": 0.08,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74937544792867,
+                26.91066880909086
+              ],
+              [
+                75.74936999243742,
+                26.91044687621836
+              ],
+              [
+                75.74937005488414,
+                26.910446878165065
+              ],
+              [
+                75.74937544792867,
+                26.91066880909086
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0042",
+    "ulpin_ready_id": "SYN-RJ-91037491-0042",
+    "block": "A3",
+    "owner": "Prakash Devi Meena",
+    "area_m2": 1319.49,
+    "perimeter_m": 149.7,
+    "confidence_score": 0.794,
+    "status": "Yellow",
+    "status_code": "Y",
+    "primary_issue": "Survey no. mismatch",
+    "recommended_action": "The municipal record cites KH-0042/1, which does not match this parcel. Reconcile the sub-division entry.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.686,
+    "metrics": {
+      "area_cadastral_m2": 1321.01,
+      "perim_cadastral_m": 149.8,
+      "area_drone_m2": 1319.49,
+      "perim_drone_m": 149.7,
+      "area_harmonized_m2": 1319.49,
+      "perim_harmonized_m": 149.7,
+      "area_municipal_m2": 1301.0,
+      "iou": 0.9659,
+      "hausdorff_m": 0.686,
+      "centroid_offset_m": 0.344,
+      "gnss_fit_m": null,
+      "gnss_drone_fit_m": null,
+      "area_diff_pct": 1.4,
+      "owner_similarity": 1.0,
+      "id_mismatch": "KH-0042/1"
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 0.88,
+      "source": 0.75,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.12,
+      "source_count": 3
+    },
+    "conflicts": [
+      {
+        "kind": "id",
+        "conflict_type": "attribute_mismatch",
+        "label": "Survey no. mismatch",
+        "severity": "minor",
+        "penalty": 0.12,
+        "detail": "Municipal record cites KH-0042/1, joined by location",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": "Prakash Devi Meena",
+    "municipal_claimed_id": "KH-0042/1",
+    "municipal_address": "Khasra 42, Block A3",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74889535236886,
+              26.910171660556095
+            ],
+            [
+              75.7493592458157,
+              26.910187111488796
+            ],
+            [
+              75.74936630022741,
+              26.91044865860033
+            ],
+            [
+              75.74889915540432,
+              26.910425957209913
+            ],
+            [
+              75.74889535236886,
+              26.910171660556095
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7488989814692,
+              26.910173744891058
+            ],
+            [
+              75.74936368877127,
+              26.910190437391222
+            ],
+            [
+              75.74937005488414,
+              26.910446878165065
+            ],
+            [
+              75.7489013320057,
+              26.910432265441823
+            ],
+            [
+              75.7488989814692,
+              26.910173744891058
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74889535236886,
+              26.910171660556095
+            ],
+            [
+              75.7493592458157,
+              26.910187111488796
+            ],
+            [
+              75.74936630022741,
+              26.91044865860033
+            ],
+            [
+              75.74889915540432,
+              26.910425957209913
+            ],
+            [
+              75.74889535236886,
+              26.910171660556095
+            ]
+          ]
+        ]
+      },
+      "gnss": [],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7491092,
+          26.9103113
+        ]
+      }
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0041",
+        "area_m2": 0.09,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74936999243742,
+                26.91044687621836
+              ],
+              [
+                75.74936368877127,
+                26.910190437391222
+              ],
+              [
+                75.74937005488414,
+                26.910446878165065
+              ],
+              [
+                75.74936999243742,
+                26.91044687621836
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "other_parcel_id": "KH-0045",
+        "area_m2": 0.12,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.7488989814692,
+                26.910173744891058
+              ],
+              [
+                75.74920533927543,
+                26.910184749576963
+              ],
+              [
+                75.74920533177425,
+                26.910184822507738
+              ],
+              [
+                75.7488989814692,
+                26.910173744891058
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "other_parcel_id": "KH-0044",
+        "area_m2": 0.08,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74936368877127,
+                26.910190437391222
+              ],
+              [
+                75.7493636890991,
+                26.91019045059683
+              ],
+              [
+                75.74920533177425,
+                26.910184822507738
+              ],
+              [
+                75.74920533927543,
+                26.910184749576963
+              ],
+              [
+                75.74936368877127,
+                26.910190437391222
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0044",
+    "ulpin_ready_id": "SYN-RJ-91007494-0044",
+    "block": "A3",
+    "owner": "Mahesh Rathore",
+    "area_m2": 2318.16,
+    "perimeter_m": 193.84,
+    "confidence_score": 0.565,
+    "status": "Red",
+    "status_code": "R",
+    "primary_issue": "Area mismatch",
+    "recommended_action": "Municipal area differs from the surveyed area. Verify on site, then update the property record.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.476,
+    "metrics": {
+      "area_cadastral_m2": 2325.89,
+      "perim_cadastral_m": 194.19,
+      "area_drone_m2": 2318.16,
+      "perim_drone_m": 193.84,
+      "area_harmonized_m2": 2318.16,
+      "perim_harmonized_m": 193.84,
+      "area_municipal_m2": 2947.0,
+      "iou": 0.9812,
+      "hausdorff_m": 0.476,
+      "centroid_offset_m": 0.305,
+      "gnss_fit_m": null,
+      "gnss_drone_fit_m": null,
+      "area_diff_pct": 27.13,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 0.45,
+      "source": 0.75,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.22,
+      "source_count": 3
+    },
+    "conflicts": [
+      {
+        "kind": "area",
+        "conflict_type": "attribute_mismatch",
+        "label": "Area mismatch",
+        "severity": "major",
+        "penalty": 0.22,
+        "detail": "Municipal area 2,947 m\u00b2 vs surveyed 2,318 m\u00b2 (27.1%)",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": "Mahesh Rathore",
+    "municipal_claimed_id": "KH-0044",
+    "municipal_address": "Khasra 44, Block A3",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74976638943176,
+              26.909799832085064
+            ],
+            [
+              75.74975906915634,
+              26.910203930331715
+            ],
+            [
+              75.7492060167254,
+              26.910181794409187
+            ],
+            [
+              75.74923949696242,
+              26.90980586995311
+            ],
+            [
+              75.74976638943176,
+              26.909799832085064
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74976885790593,
+              26.909803060120094
+            ],
+            [
+              75.74976320284931,
+              26.910204648699015
+            ],
+            [
+              75.74920533177425,
+              26.910184822507738
+            ],
+            [
+              75.74924432947348,
+              26.909805663746216
+            ],
+            [
+              75.74976885790593,
+              26.909803060120094
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74976638943176,
+              26.909799832085064
+            ],
+            [
+              75.74975906915634,
+              26.910203930331715
+            ],
+            [
+              75.7492060167254,
+              26.910181794409187
+            ],
+            [
+              75.74923949696242,
+              26.90980586995311
+            ],
+            [
+              75.74976638943176,
+              26.909799832085064
+            ]
+          ]
+        ]
+      },
+      "gnss": [],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7495073,
+          26.9100008
+        ]
+      }
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0042",
+        "area_m2": 0.08,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74936368877127,
+                26.910190437391222
+              ],
+              [
+                75.7493636890991,
+                26.91019045059683
+              ],
+              [
+                75.74920533177425,
+                26.910184822507738
+              ],
+              [
+                75.74920533927543,
+                26.910184749576963
+              ],
+              [
+                75.74936368877127,
+                26.910190437391222
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "other_parcel_id": "KH-0053",
+        "area_m2": 0.1,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.74976320284931,
+                26.910204648699015
+              ],
+              [
+                75.74976315602882,
+                26.910204647035147
+              ],
+              [
+                75.74976885790593,
+                26.909803060120094
+              ],
+              [
+                75.74976320284931,
+                26.910204648699015
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0045",
+    "ulpin_ready_id": "SYN-RJ-90997490-0045",
+    "block": "A3",
+    "owner": "Meera Das Gurjar",
+    "area_m2": 1334.16,
+    "perimeter_m": 147.19,
+    "confidence_score": 0.72,
+    "status": "Yellow",
+    "status_code": "Y",
+    "primary_issue": "Missing municipal record",
+    "recommended_action": "No municipal property record was found for this parcel. Confirm assessment status with the local body.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "GNSS"
+    ],
+    "hausdorff_m": 0.714,
+    "metrics": {
+      "area_cadastral_m2": 1344.16,
+      "perim_cadastral_m": 147.85,
+      "area_drone_m2": 1334.16,
+      "perim_drone_m": 147.19,
+      "area_harmonized_m2": 1334.16,
+      "perim_harmonized_m": 147.19,
+      "area_municipal_m2": null,
+      "iou": 0.977,
+      "hausdorff_m": 0.714,
+      "centroid_offset_m": 0.231,
+      "gnss_fit_m": 0.258,
+      "gnss_drone_fit_m": 0.317,
+      "area_diff_pct": null,
+      "owner_similarity": null,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 0.5,
+      "source": 0.75,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.08,
+      "source_count": 3
+    },
+    "conflicts": [
+      {
+        "kind": "missing",
+        "conflict_type": "attribute_mismatch",
+        "label": "Missing municipal record",
+        "severity": "minor",
+        "penalty": 0.08,
+        "detail": "No municipal record joined to this parcel",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": null,
+    "municipal_claimed_id": null,
+    "municipal_address": null,
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74924378741302,
+              26.909807454216345
+            ],
+            [
+              75.74920217883285,
+              26.910184694784895
+            ],
+            [
+              75.7488947881428,
+              26.910167041083596
+            ],
+            [
+              75.7488944941885,
+              26.909806598703167
+            ],
+            [
+              75.74924378741302,
+              26.909807454216345
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74924432947348,
+              26.909805663746216
+            ],
+            [
+              75.74920533177425,
+              26.910184822507738
+            ],
+            [
+              75.7488989814692,
+              26.910173744891058
+            ],
+            [
+              75.74889548595479,
+              26.909807333759872
+            ],
+            [
+              75.74924432947348,
+              26.909805663746216
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74924378741302,
+              26.909807454216345
+            ],
+            [
+              75.74920217883285,
+              26.910184694784895
+            ],
+            [
+              75.7488947881428,
+              26.910167041083596
+            ],
+            [
+              75.7488944941885,
+              26.909806598703167
+            ],
+            [
+              75.74924378741302,
+              26.909807454216345
+            ]
+          ]
+        ]
+      },
+      "gnss": [
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7492432,
+            26.909804
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7488943,
+            26.9098067
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7488969,
+            26.9101717
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7492031,
+            26.9101821
+          ]
+        }
+      ],
+      "municipal_pin": null
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0042",
+        "area_m2": 0.12,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.7488989814692,
+                26.910173744891058
+              ],
+              [
+                75.74920533927543,
+                26.910184749576963
+              ],
+              [
+                75.74920533177425,
+                26.910184822507738
+              ],
+              [
+                75.7488989814692,
+                26.910173744891058
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0046",
+    "ulpin_ready_id": "SYN-RJ-91087507-0046",
+    "block": "A3",
+    "owner": "Kamla Singh Khandelwal",
+    "area_m2": 2734.77,
+    "perimeter_m": 219.71,
+    "confidence_score": 0.4087,
+    "status": "Red",
+    "status_code": "R",
+    "primary_issue": "Boundary deviation",
+    "recommended_action": "Drone and GNSS agree against the cadastral sheet, so the record is likely stale. Propose a cadastral update.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "GNSS",
+      "Municipal"
+    ],
+    "hausdorff_m": 7.9,
+    "metrics": {
+      "area_cadastral_m2": 2722.74,
+      "perim_cadastral_m": 219.01,
+      "area_drone_m2": 2734.77,
+      "perim_drone_m": 219.71,
+      "area_harmonized_m2": 2734.77,
+      "perim_harmonized_m": 219.71,
+      "area_municipal_m2": 2717.0,
+      "iou": 0.6453,
+      "hausdorff_m": 7.9,
+      "centroid_offset_m": 7.629,
+      "gnss_fit_m": 7.519,
+      "gnss_drone_fit_m": 0.278,
+      "area_diff_pct": 0.65,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 0.3174,
+      "attribute": 1.0,
+      "source": 1.0,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.25,
+      "source_count": 4
+    },
+    "conflicts": [
+      {
+        "kind": "dev",
+        "conflict_type": "boundary_deviation",
+        "label": "Boundary deviation",
+        "severity": "major",
+        "penalty": 0.25,
+        "detail": "Cadastral and drone boundaries differ by 7.9 m",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": "Kamla Singh Khandelwal",
+    "municipal_claimed_id": "KH-0046",
+    "municipal_address": "Khasra 46, Block A3",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.75030685546818,
+              26.910785166434767
+            ],
+            [
+              75.75104012396186,
+              26.91076601035619
+            ],
+            [
+              75.75104326601247,
+              26.911112949227114
+            ],
+            [
+              75.75033333347547,
+              26.91112668176761
+            ],
+            [
+              75.75030685546818,
+              26.910785166434767
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.75034967638788,
+              26.910727365740392
+            ],
+            [
+              75.7510807661734,
+              26.91070926831108
+            ],
+            [
+              75.75108376356138,
+              26.911057155917508
+            ],
+            [
+              75.75037978935565,
+              26.911068780494546
+            ],
+            [
+              75.75034967638788,
+              26.910727365740392
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.75030685546818,
+              26.910785166434767
+            ],
+            [
+              75.75104012396186,
+              26.91076601035619
+            ],
+            [
+              75.75104326601247,
+              26.911112949227114
+            ],
+            [
+              75.75033333347547,
+              26.91112668176761
+            ],
+            [
+              75.75030685546818,
+              26.910785166434767
+            ]
+          ]
+        ]
+      },
+      "gnss": [
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7503092,
+            26.9107845
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7503375,
+            26.9111241
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7510432,
+            26.9111144
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7510382,
+            26.9107667
+          ]
+        }
+      ],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7507019,
+          26.9108923
+        ]
+      }
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0048",
+        "area_m2": 0.08,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.75037978935565,
+                26.911068780494546
+              ],
+              [
+                75.75034967638788,
+                26.910727365740392
+              ],
+              [
+                75.75037983105297,
+                26.911068779806104
+              ],
+              [
+                75.75037978935565,
+                26.911068780494546
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0048",
+    "ulpin_ready_id": "SYN-RJ-91097500-0048",
+    "block": "A3",
+    "owner": "Mahesh Bairwa",
+    "area_m2": 2472.3,
+    "perimeter_m": 203.12,
+    "confidence_score": 0.8175,
+    "status": "Yellow",
+    "status_code": "Y",
+    "primary_issue": "Owner mismatch",
+    "recommended_action": "Owner name differs between the cadastral and municipal records. Check against the mutation register.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.599,
+    "metrics": {
+      "area_cadastral_m2": 2473.0,
+      "perim_cadastral_m": 203.12,
+      "area_drone_m2": 2472.3,
+      "perim_drone_m": 203.12,
+      "area_harmonized_m2": 2472.3,
+      "perim_harmonized_m": 203.12,
+      "area_municipal_m2": 2451.0,
+      "iou": 0.9704,
+      "hausdorff_m": 0.599,
+      "centroid_offset_m": 0.554,
+      "gnss_fit_m": null,
+      "gnss_drone_fit_m": null,
+      "area_diff_pct": 0.86,
+      "owner_similarity": 0.333,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 0.825,
+      "source": 0.75,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.08,
+      "source_count": 3
+    },
+    "conflicts": [
+      {
+        "kind": "owner",
+        "conflict_type": "attribute_mismatch",
+        "label": "Owner mismatch",
+        "severity": "minor",
+        "penalty": 0.08,
+        "detail": "Cadastral \"Mahesh Bairwa\" vs municipal \"Meera Bairwa\"",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": "Meera Bairwa",
+    "municipal_claimed_id": "KH-0048",
+    "municipal_address": "Khasra 48, Block A3",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74975651103951,
+              26.910737405180505
+            ],
+            [
+              75.7503503558613,
+              26.91072199032119
+            ],
+            [
+              75.75038270943338,
+              26.911086993010887
+            ],
+            [
+              75.74974954029402,
+              26.911104476667422
+            ],
+            [
+              75.74975651103951,
+              26.910737405180505
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74975531168987,
+              26.91074183539149
+            ],
+            [
+              75.75034967638788,
+              26.910727365740392
+            ],
+            [
+              75.75038189779188,
+              26.911092179539146
+            ],
+            [
+              75.74974972504917,
+              26.91110957664748
+            ],
+            [
+              75.74975531168987,
+              26.91074183539149
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74975651103951,
+              26.910737405180505
+            ],
+            [
+              75.7503503558613,
+              26.91072199032119
+            ],
+            [
+              75.75038270943338,
+              26.911086993010887
+            ],
+            [
+              75.74974954029402,
+              26.911104476667422
+            ],
+            [
+              75.74975651103951,
+              26.910737405180505
+            ]
+          ]
+        ]
+      },
+      "gnss": [],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7500737,
+          26.9109114
+        ]
+      }
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0046",
+        "area_m2": 0.08,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.75037978935565,
+                26.911068780494546
+              ],
+              [
+                75.75034967638788,
+                26.910727365740392
+              ],
+              [
+                75.75037983105297,
+                26.911068779806104
+              ],
+              [
+                75.75037978935565,
+                26.911068780494546
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "parcel_id": "KH-0049",
+    "ulpin_ready_id": "SYN-RJ-91127499-0049",
+    "block": "A3",
+    "owner": "Hanuman Singh Sharma",
+    "area_m2": 1187.41,
+    "perimeter_m": 138.34,
+    "confidence_score": 0.8586,
+    "status": "Yellow",
+    "status_code": "Y",
+    "primary_issue": "Area mismatch",
+    "recommended_action": "Municipal area differs from the surveyed area. Verify on site, then update the property record.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "GNSS",
+      "Municipal"
+    ],
+    "hausdorff_m": 0.869,
+    "metrics": {
+      "area_cadastral_m2": 1192.44,
+      "perim_cadastral_m": 138.7,
+      "area_drone_m2": 1187.41,
+      "perim_drone_m": 138.34,
+      "area_harmonized_m2": 1187.41,
+      "perim_harmonized_m": 138.34,
+      "area_municipal_m2": 1311.0,
+      "iou": 0.9577,
+      "hausdorff_m": 0.869,
+      "centroid_offset_m": 0.616,
+      "gnss_fit_m": 0.529,
+      "gnss_drone_fit_m": 0.19,
+      "area_diff_pct": 10.41,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 0.9978,
+      "attribute": 0.7989,
+      "source": 1.0,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.08,
+      "source_count": 4
+    },
+    "conflicts": [
+      {
+        "kind": "area",
+        "conflict_type": "attribute_mismatch",
+        "label": "Area mismatch",
+        "severity": "minor",
+        "penalty": 0.08,
+        "detail": "Municipal area 1,311 m\u00b2 vs surveyed 1,187 m\u00b2 (10.4%)",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": "Hanuman Singh Sharma",
+    "municipal_claimed_id": "KH-0049",
+    "municipal_address": "Khasra 49, Block A3",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74974664222376,
+              26.91144016237245
+            ],
+            [
+              75.74974923764735,
+              26.91110439702019
+            ],
+            [
+              75.75005192737468,
+              26.91109910592293
+            ],
+            [
+              75.75008791332618,
+              26.911433284993514
+            ],
+            [
+              75.74974664222376,
+              26.91144016237245
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74974456766037,
+              26.911447784202334
+            ],
+            [
+              75.74974972504917,
+              26.91110957664748
+            ],
+            [
+              75.75005031072016,
+              26.91110134448822
+            ],
+            [
+              75.7500845396356,
+              26.91143937892712
+            ],
+            [
+              75.74974456766037,
+              26.911447784202334
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.74974664222376,
+              26.91144016237245
+            ],
+            [
+              75.74974923764735,
+              26.91110439702019
+            ],
+            [
+              75.75005192737468,
+              26.91109910592293
+            ],
+            [
+              75.75008791332618,
+              26.911433284993514
+            ],
+            [
+              75.74974664222376,
+              26.91144016237245
+            ]
+          ]
+        ]
+      },
+      "gnss": [
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7497448,
+            26.9114415
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7500864,
+            26.9114354
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7500529,
+            26.911098
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7497491,
+            26.9111052
+          ]
+        }
+      ],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7499016,
+          26.9112759
+        ]
+      }
+    },
+    "overlaps": []
+  },
+  {
+    "parcel_id": "KH-0051",
+    "ulpin_ready_id": "SYN-RJ-91007507-0051",
+    "block": "A3",
+    "owner": "Lakhan Khandelwal",
+    "area_m2": 3091.53,
+    "perimeter_m": 222.5,
+    "confidence_score": 0.88,
+    "status": "Yellow",
+    "status_code": "Y",
+    "primary_issue": "Boundary deviation",
+    "recommended_action": "GNSS supports the cadastral boundary. Check orthomosaic georeferencing before changing the record.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "GNSS",
+      "Municipal"
+    ],
+    "hausdorff_m": 3.712,
+    "metrics": {
+      "area_cadastral_m2": 3081.05,
+      "perim_cadastral_m": 222.08,
+      "area_drone_m2": 3091.53,
+      "perim_drone_m": 222.5,
+      "area_harmonized_m2": 3091.53,
+      "perim_harmonized_m": 222.5,
+      "area_municipal_m2": 3063.0,
+      "iou": 0.8678,
+      "hausdorff_m": 3.712,
+      "centroid_offset_m": 3.554,
+      "gnss_fit_m": 0.181,
+      "gnss_drone_fit_m": 3.442,
+      "area_diff_pct": 0.92,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 1.0,
+      "attribute": 1.0,
+      "source": 1.0,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.12,
+      "source_count": 4
+    },
+    "conflicts": [
+      {
+        "kind": "dev",
+        "conflict_type": "boundary_deviation",
+        "label": "Boundary deviation",
+        "severity": "minor",
+        "penalty": 0.12,
+        "detail": "Cadastral and drone boundaries differ by 3.7 m",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": "Lakhan Khandelwal",
+    "municipal_claimed_id": "KH-0051",
+    "municipal_address": "Khasra 51, Block A3",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7504882669805,
+              26.909767738769876
+            ],
+            [
+              75.75106855086598,
+              26.909765908331906
+            ],
+            [
+              75.75107413431745,
+              26.910259579426658
+            ],
+            [
+              75.75051734087165,
+              26.910262666393965
+            ],
+            [
+              75.7504882669805,
+              26.909767738769876
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7504970950823,
+              26.909799146273393
+            ],
+            [
+              75.7510723456681,
+              26.90979606958605
+            ],
+            [
+              75.75107701002686,
+              26.91029085604176
+            ],
+            [
+              75.7505227688199,
+              26.910296150406445
+            ],
+            [
+              75.7504970950823,
+              26.909799146273393
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7504882669805,
+              26.909767738769876
+            ],
+            [
+              75.75106855086598,
+              26.909765908331906
+            ],
+            [
+              75.75107413431745,
+              26.910259579426658
+            ],
+            [
+              75.75051734087165,
+              26.910262666393965
+            ],
+            [
+              75.7504882669805,
+              26.909767738769876
+            ]
+          ]
+        ]
+      },
+      "gnss": [
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7504955,
+            26.9097992
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7505237,
+            26.9102935
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7510772,
+            26.9102897
+          ]
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            75.7510711,
+            26.9097964
+          ]
+        }
+      ],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7507836,
+          26.910054
+        ]
+      }
+    },
+    "overlaps": []
+  },
+  {
+    "parcel_id": "KH-0052",
+    "ulpin_ready_id": "SYN-RJ-91057508-0052",
+    "block": "A3",
+    "owner": "Prakash Das Prajapat",
+    "area_m2": 2531.33,
+    "perimeter_m": 201.87,
+    "confidence_score": 0.8017,
+    "status": "Yellow",
+    "status_code": "Y",
+    "primary_issue": "Boundary deviation",
+    "recommended_action": "Two geometry sources disagree. Schedule a GNSS check of corner points.",
+    "sources": [
+      "Cadastral",
+      "Drone",
+      "Municipal"
+    ],
+    "hausdorff_m": 3.908,
+    "metrics": {
+      "area_cadastral_m2": 2534.39,
+      "perim_cadastral_m": 201.93,
+      "area_drone_m2": 2531.33,
+      "perim_drone_m": 201.87,
+      "area_harmonized_m2": 2531.33,
+      "perim_harmonized_m": 201.87,
+      "area_municipal_m2": 2544.0,
+      "iou": 0.8274,
+      "hausdorff_m": 3.908,
+      "centroid_offset_m": 3.778,
+      "gnss_fit_m": null,
+      "gnss_drone_fit_m": null,
+      "area_diff_pct": 0.5,
+      "owner_similarity": 1.0,
+      "id_mismatch": null
+    },
+    "parts": {
+      "geometric": 0.9434,
+      "attribute": 1.0,
+      "source": 0.75,
+      "w1": 0.5,
+      "w2": 0.3,
+      "w3": 0.2,
+      "penalty": 0.12,
+      "source_count": 3
+    },
+    "conflicts": [
+      {
+        "kind": "dev",
+        "conflict_type": "boundary_deviation",
+        "label": "Boundary deviation",
+        "severity": "minor",
+        "penalty": 0.12,
+        "detail": "Cadastral and drone boundaries differ by 3.9 m",
+        "other_parcel_id": null
+      }
+    ],
+    "municipal_owner": "Prakash Das Prajapat",
+    "municipal_claimed_id": "KH-0052",
+    "municipal_address": "Khasra 52, Block A3",
+    "geometries": {
+      "harmonized": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.75048864173634,
+              26.910310190159866
+            ],
+            [
+              75.7510447233585,
+              26.910307549472517
+            ],
+            [
+              75.7510462886704,
+              26.910723626052025
+            ],
+            [
+              75.75050765324653,
+              26.910734768941115
+            ],
+            [
+              75.75048864173634,
+              26.910310190159866
+            ]
+          ]
+        ]
+      },
+      "cadastral": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7505227688199,
+              26.910296150406445
+            ],
+            [
+              75.75107701002686,
+              26.91029085604176
+            ],
+            [
+              75.7510807661734,
+              26.91070926831108
+            ],
+            [
+              75.75054457191598,
+              26.910722538049786
+            ],
+            [
+              75.7505227688199,
+              26.910296150406445
+            ]
+          ]
+        ]
+      },
+      "drone": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.75048864173634,
+              26.910310190159866
+            ],
+            [
+              75.7510447233585,
+              26.910307549472517
+            ],
+            [
+              75.7510462886704,
+              26.910723626052025
+            ],
+            [
+              75.75050765324653,
+              26.910734768941115
+            ],
+            [
+              75.75048864173634,
+              26.910310190159866
+            ]
+          ]
+        ]
+      },
+      "gnss": [],
+      "municipal_pin": {
+        "type": "Point",
+        "coordinates": [
+          75.7507993,
+          26.9105167
+        ]
+      }
+    },
+    "overlaps": [
+      {
+        "other_parcel_id": "KH-0056",
+        "area_m2": 0.08,
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                75.75054457191598,
+                26.910722538049786
+              ],
+              [
+                75.75052605208785,
+                26.91036035920086
+              ],
+              [
+                75.75052609380293,
+                26.910360359701908
+              ],
+              [
+                75.75054457191598,
+                26.910722538049786
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+]

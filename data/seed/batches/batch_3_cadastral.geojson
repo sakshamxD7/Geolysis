@@ -1,0 +1,8604 @@
+{
+  "type": "FeatureCollection",
+  "name": "cadastral_synthetic_jaipur",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32643"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0001",
+        "block": "A1",
+        "owner": "Meera Chand Choudhary",
+        "ulpin_ready_id": "SYN-RJ-91117448-0001"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573987.04,
+              2976785.568
+            ],
+            [
+              573935.225,
+              2976784.274
+            ],
+            [
+              573931.961,
+              2976845.08
+            ],
+            [
+              573989.415,
+              2976844.878
+            ],
+            [
+              573987.04,
+              2976785.568
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0002",
+        "block": "A1",
+        "owner": "Mohan Ram Sharma",
+        "ulpin_ready_id": "SYN-RJ-91117444-0002"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573935.225,
+              2976784.274
+            ],
+            [
+              573900.289,
+              2976783.423
+            ],
+            [
+              573899.494,
+              2976845.21
+            ],
+            [
+              573931.961,
+              2976845.08
+            ],
+            [
+              573935.225,
+              2976784.274
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0003",
+        "block": "A1",
+        "owner": "Sunita Yadav",
+        "ulpin_ready_id": "SYN-RJ-91077449-0003"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573985.093,
+              2976738.192
+            ],
+            [
+              573951.618,
+              2976739.247
+            ],
+            [
+              573949.265,
+              2976784.624
+            ],
+            [
+              573987.04,
+              2976785.568
+            ],
+            [
+              573985.093,
+              2976738.192
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0004",
+        "block": "A1",
+        "owner": "Ramdev Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-91077445-0004"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573951.618,
+              2976739.247
+            ],
+            [
+              573900.794,
+              2976740.857
+            ],
+            [
+              573900.289,
+              2976783.423
+            ],
+            [
+              573949.265,
+              2976784.624
+            ],
+            [
+              573951.618,
+              2976739.247
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0005",
+        "block": "A1",
+        "owner": "Ramesh Saini",
+        "ulpin_ready_id": "SYN-RJ-91007448-0005"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573935.939,
+              2976668.127
+            ],
+            [
+              573934.69,
+              2976702.518
+            ],
+            [
+              573983.597,
+              2976702.431
+            ],
+            [
+              573982.127,
+              2976668.212
+            ],
+            [
+              573935.939,
+              2976668.127
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0006",
+        "block": "A1",
+        "owner": "Savitri Ram Sharma",
+        "ulpin_ready_id": "SYN-RJ-91037448-0006"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573934.69,
+              2976702.518
+            ],
+            [
+              573933.308,
+              2976739.827
+            ],
+            [
+              573985.093,
+              2976738.192
+            ],
+            [
+              573983.597,
+              2976702.431
+            ],
+            [
+              573934.69,
+              2976702.518
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0007",
+        "block": "A1",
+        "owner": "Savitri Singh Gurjar",
+        "ulpin_ready_id": "SYN-RJ-91017444-0007"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573935.939,
+              2976668.127
+            ],
+            [
+              573901.555,
+              2976668.068
+            ],
+            [
+              573900.794,
+              2976740.857
+            ],
+            [
+              573933.308,
+              2976739.827
+            ],
+            [
+              573935.939,
+              2976668.127
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0008",
+        "block": "A1",
+        "owner": "Ramdev Jat",
+        "ulpin_ready_id": "SYN-RJ-91067462-0008"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574067.482,
+              2976744.727
+            ],
+            [
+              574067.12,
+              2976777.017
+            ],
+            [
+              574121.852,
+              2976778.549
+            ],
+            [
+              574122.13,
+              2976746.363
+            ],
+            [
+              574067.482,
+              2976744.727
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0009",
+        "block": "A1",
+        "owner": "Dinesh Kumawat",
+        "ulpin_ready_id": "SYN-RJ-91097461-0009"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574067.12,
+              2976777.017
+            ],
+            [
+              574066.77,
+              2976806.386
+            ],
+            [
+              574121.621,
+              2976803.471
+            ],
+            [
+              574121.852,
+              2976778.549
+            ],
+            [
+              574067.12,
+              2976777.017
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0010",
+        "block": "A1",
+        "owner": "Laxmi Ram Bairwa",
+        "ulpin_ready_id": "SYN-RJ-91127462-0010"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574066.77,
+              2976806.386
+            ],
+            [
+              574066.292,
+              2976844.655
+            ],
+            [
+              574121.219,
+              2976844.496
+            ],
+            [
+              574121.621,
+              2976803.471
+            ],
+            [
+              574066.77,
+              2976806.386
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0011",
+        "block": "A1",
+        "owner": "Kamla Ram Sharma",
+        "ulpin_ready_id": "SYN-RJ-91077453-0011"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573986.95,
+              2976783.299
+            ],
+            [
+              574033.721,
+              2976783.703
+            ],
+            [
+              574036.209,
+              2976743.8
+            ],
+            [
+              573985.266,
+              2976742.288
+            ],
+            [
+              573986.95,
+              2976783.299
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0012",
+        "block": "A1",
+        "owner": "Prakash Jat",
+        "ulpin_ready_id": "SYN-RJ-91077457-0012"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574033.721,
+              2976783.703
+            ],
+            [
+              574067.039,
+              2976783.987
+            ],
+            [
+              574067.482,
+              2976744.727
+            ],
+            [
+              574036.209,
+              2976743.8
+            ],
+            [
+              574033.721,
+              2976783.703
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0013",
+        "block": "A1",
+        "owner": "Dinesh Devi Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-91117453-0013"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573989.415,
+              2976844.878
+            ],
+            [
+              574024.011,
+              2976844.772
+            ],
+            [
+              574023.946,
+              2976783.612
+            ],
+            [
+              573986.95,
+              2976783.299
+            ],
+            [
+              573989.415,
+              2976844.878
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0014",
+        "block": "A1",
+        "owner": "Mohan Choudhary",
+        "ulpin_ready_id": "SYN-RJ-91117457-0014"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574024.011,
+              2976844.772
+            ],
+            [
+              574066.292,
+              2976844.655
+            ],
+            [
+              574067.039,
+              2976783.987
+            ],
+            [
+              574023.946,
+              2976783.612
+            ],
+            [
+              574024.011,
+              2976844.772
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0015",
+        "block": "A1",
+        "owner": "Sunita Gurjar",
+        "ulpin_ready_id": "SYN-RJ-91007458-0015"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574047.01,
+              2976704.198
+            ],
+            [
+              574078.805,
+              2976704.794
+            ],
+            [
+              574078.4,
+              2976668.439
+            ],
+            [
+              574047.932,
+              2976668.367
+            ],
+            [
+              574047.01,
+              2976704.198
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0016",
+        "block": "A1",
+        "owner": "Shyam Lal Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-91007462-0016"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574078.805,
+              2976704.794
+            ],
+            [
+              574122.457,
+              2976705.629
+            ],
+            [
+              574122.718,
+              2976668.557
+            ],
+            [
+              574078.4,
+              2976668.439
+            ],
+            [
+              574078.805,
+              2976704.794
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0017",
+        "block": "A1",
+        "owner": "Narayan Rathore",
+        "ulpin_ready_id": "SYN-RJ-91037459-0017"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574045.945,
+              2976744.088
+            ],
+            [
+              574085.52,
+              2976745.272
+            ],
+            [
+              574089.089,
+              2976704.989
+            ],
+            [
+              574047.01,
+              2976704.198
+            ],
+            [
+              574045.945,
+              2976744.088
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0018",
+        "block": "A1",
+        "owner": "Mohan Singh Saini",
+        "ulpin_ready_id": "SYN-RJ-91037463-0018"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574085.52,
+              2976745.272
+            ],
+            [
+              574122.13,
+              2976746.363
+            ],
+            [
+              574122.457,
+              2976705.629
+            ],
+            [
+              574089.089,
+              2976704.989
+            ],
+            [
+              574085.52,
+              2976745.272
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0019",
+        "block": "A1",
+        "owner": "Prakash Chand Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-91007454-0019"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573982.127,
+              2976668.212
+            ],
+            [
+              573983.961,
+              2976711.114
+            ],
+            [
+              574046.792,
+              2976712.196
+            ],
+            [
+              574047.932,
+              2976668.367
+            ],
+            [
+              573982.127,
+              2976668.212
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0020",
+        "block": "A1",
+        "owner": "Shyam Das Saini",
+        "ulpin_ready_id": "SYN-RJ-91037454-0020"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573983.961,
+              2976711.114
+            ],
+            [
+              573985.266,
+              2976742.288
+            ],
+            [
+              574045.945,
+              2976744.088
+            ],
+            [
+              574046.792,
+              2976712.196
+            ],
+            [
+              573983.961,
+              2976711.114
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0021",
+        "block": "A2",
+        "owner": "Ramesh Jat",
+        "ulpin_ready_id": "SYN-RJ-91087472-0021"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574183.283,
+              2976806.017
+            ],
+            [
+              574222.226,
+              2976805.856
+            ],
+            [
+              574220.102,
+              2976746.283
+            ],
+            [
+              574185.144,
+              2976745.757
+            ],
+            [
+              574183.283,
+              2976806.017
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0022",
+        "block": "A2",
+        "owner": "Rukmani Prajapat",
+        "ulpin_ready_id": "SYN-RJ-91087476-0022"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574222.226,
+              2976805.856
+            ],
+            [
+              574251.93,
+              2976805.727
+            ],
+            [
+              574251.201,
+              2976746.755
+            ],
+            [
+              574220.102,
+              2976746.283
+            ],
+            [
+              574222.226,
+              2976805.856
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0023",
+        "block": "A2",
+        "owner": "Dinesh Chand Prajapat",
+        "ulpin_ready_id": "SYN-RJ-91127474-0023"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574183.283,
+              2976806.017
+            ],
+            [
+              574181.966,
+              2976847.647
+            ],
+            [
+              574252.424,
+              2976847.808
+            ],
+            [
+              574251.93,
+              2976805.727
+            ],
+            [
+              574183.283,
+              2976806.017
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0024",
+        "block": "A2",
+        "owner": "Dinesh Devi Saini",
+        "ulpin_ready_id": "SYN-RJ-91077468-0024"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574131.491,
+              2976744.929
+            ],
+            [
+              574132.274,
+              2976795.472
+            ],
+            [
+              574183.477,
+              2976799.871
+            ],
+            [
+              574185.144,
+              2976745.757
+            ],
+            [
+              574131.491,
+              2976744.929
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0025",
+        "block": "A2",
+        "owner": "Dinesh Saini",
+        "ulpin_ready_id": "SYN-RJ-91127468-0025"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574132.274,
+              2976795.472
+            ],
+            [
+              574133.041,
+              2976847.509
+            ],
+            [
+              574181.966,
+              2976847.647
+            ],
+            [
+              574183.477,
+              2976799.871
+            ],
+            [
+              574132.274,
+              2976795.472
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0026",
+        "block": "A2",
+        "owner": "Ramdev Gurjar",
+        "ulpin_ready_id": "SYN-RJ-91007474-0026"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574177.266,
+              2976669.675
+            ],
+            [
+              574180.135,
+              2976712.64
+            ],
+            [
+              574250.781,
+              2976714.809
+            ],
+            [
+              574250.16,
+              2976669.577
+            ],
+            [
+              574177.266,
+              2976669.675
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0027",
+        "block": "A2",
+        "owner": "Ramdev Kumar Bairwa",
+        "ulpin_ready_id": "SYN-RJ-91037474-0027"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574180.135,
+              2976712.64
+            ],
+            [
+              574182.317,
+              2976745.712
+            ],
+            [
+              574251.201,
+              2976746.755
+            ],
+            [
+              574250.781,
+              2976714.809
+            ],
+            [
+              574180.135,
+              2976712.64
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0028",
+        "block": "A2",
+        "owner": "Narayan Sharma",
+        "ulpin_ready_id": "SYN-RJ-91007468-0028"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574130.226,
+              2976669.736
+            ],
+            [
+              574130.862,
+              2976706.682
+            ],
+            [
+              574179.608,
+              2976704.73
+            ],
+            [
+              574177.266,
+              2976669.675
+            ],
+            [
+              574130.226,
+              2976669.736
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0029",
+        "block": "A2",
+        "owner": "Narayan Jat",
+        "ulpin_ready_id": "SYN-RJ-91037468-0029"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574130.862,
+              2976706.682
+            ],
+            [
+              574131.491,
+              2976744.929
+            ],
+            [
+              574182.317,
+              2976745.712
+            ],
+            [
+              574179.608,
+              2976704.73
+            ],
+            [
+              574130.862,
+              2976706.682
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0030",
+        "block": "A2",
+        "owner": "Dinesh Ram Jat",
+        "ulpin_ready_id": "SYN-RJ-91097484-0030"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574289.319,
+              2976776.75
+            ],
+            [
+              574289.657,
+              2976814.511
+            ],
+            [
+              574347.728,
+              2976813.405
+            ],
+            [
+              574347.543,
+              2976778.842
+            ],
+            [
+              574289.319,
+              2976776.75
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0031",
+        "block": "A2",
+        "owner": "Narayan Ram Jat",
+        "ulpin_ready_id": "SYN-RJ-91137484-0031"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574289.657,
+              2976814.511
+            ],
+            [
+              574289.949,
+              2976847.865
+            ],
+            [
+              574347.904,
+              2976847.926
+            ],
+            [
+              574347.728,
+              2976813.405
+            ],
+            [
+              574289.657,
+              2976814.511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0032",
+        "block": "A2",
+        "owner": "Shyam Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-91117479-0032"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574289.319,
+              2976776.75
+            ],
+            [
+              574251.567,
+              2976775.372
+            ],
+            [
+              574252.424,
+              2976847.808
+            ],
+            [
+              574289.949,
+              2976847.865
+            ],
+            [
+              574289.319,
+              2976776.75
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0033",
+        "block": "A2",
+        "owner": "Mahesh Das Jat",
+        "ulpin_ready_id": "SYN-RJ-91067484-0033"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574347.275,
+              2976732.043
+            ],
+            [
+              574287.915,
+              2976731.985
+            ],
+            [
+              574292.224,
+              2976776.853
+            ],
+            [
+              574347.543,
+              2976778.842
+            ],
+            [
+              574347.275,
+              2976732.043
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0034",
+        "block": "A2",
+        "owner": "Mahesh Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-91067479-0034"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574287.915,
+              2976731.985
+            ],
+            [
+              574251.013,
+              2976731.94
+            ],
+            [
+              574251.567,
+              2976775.372
+            ],
+            [
+              574292.224,
+              2976776.853
+            ],
+            [
+              574287.915,
+              2976731.985
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0035",
+        "block": "A2",
+        "owner": "Suresh Chand Meena",
+        "ulpin_ready_id": "SYN-RJ-91017485-0035"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574346.867,
+              2976669.377
+            ],
+            [
+              574296.731,
+              2976669.49
+            ],
+            [
+              574301.607,
+              2976732.004
+            ],
+            [
+              574347.275,
+              2976732.043
+            ],
+            [
+              574346.867,
+              2976669.377
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0036",
+        "block": "A2",
+        "owner": "Santosh Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-91007480-0036"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574250.16,
+              2976669.577
+            ],
+            [
+              574250.688,
+              2976707.526
+            ],
+            [
+              574299.862,
+              2976709.486
+            ],
+            [
+              574296.731,
+              2976669.49
+            ],
+            [
+              574250.16,
+              2976669.577
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0037",
+        "block": "A2",
+        "owner": "Savitri Jat",
+        "ulpin_ready_id": "SYN-RJ-91037480-0037"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574250.688,
+              2976707.526
+            ],
+            [
+              574251.013,
+              2976731.94
+            ],
+            [
+              574301.607,
+              2976732.004
+            ],
+            [
+              574299.862,
+              2976709.486
+            ],
+            [
+              574250.688,
+              2976707.526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0038",
+        "block": "A3",
+        "owner": "Ramesh Ram Verma",
+        "ulpin_ready_id": "SYN-RJ-91107495-0038"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574447.128,
+              2976763.578
+            ],
+            [
+              574413.87,
+              2976761.567
+            ],
+            [
+              574410.469,
+              2976848.545
+            ],
+            [
+              574445.489,
+              2976847.798
+            ],
+            [
+              574447.128,
+              2976763.578
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0039",
+        "block": "A3",
+        "owner": "Bhagwan Kumar Gurjar",
+        "ulpin_ready_id": "SYN-RJ-91087491-0039"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574362.462,
+              2976758.443
+            ],
+            [
+              574362.525,
+              2976811.135
+            ],
+            [
+              574412.043,
+              2976808.392
+            ],
+            [
+              574413.87,
+              2976761.567
+            ],
+            [
+              574362.462,
+              2976758.443
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0040",
+        "block": "A3",
+        "owner": "Lakhan Yadav",
+        "ulpin_ready_id": "SYN-RJ-91127491-0040"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574362.525,
+              2976811.135
+            ],
+            [
+              574362.574,
+              2976849.533
+            ],
+            [
+              574410.469,
+              2976848.545
+            ],
+            [
+              574412.043,
+              2976808.392
+            ],
+            [
+              574362.525,
+              2976811.135
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0041",
+        "block": "A3",
+        "owner": "Lakhan Prajapat",
+        "ulpin_ready_id": "SYN-RJ-91047495-0041"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574448.155,
+              2976710.115
+            ],
+            [
+              574408.493,
+              2976708.306
+            ],
+            [
+              574409.347,
+              2976761.299
+            ],
+            [
+              574447.128,
+              2976763.578
+            ],
+            [
+              574448.155,
+              2976710.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0042",
+        "block": "A3",
+        "owner": "Prakash Devi Meena",
+        "ulpin_ready_id": "SYN-RJ-91037491-0042"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574362.359,
+              2976706.184
+            ],
+            [
+              574362.423,
+              2976734.82
+            ],
+            [
+              574408.957,
+              2976736.714
+            ],
+            [
+              574408.493,
+              2976708.306
+            ],
+            [
+              574362.359,
+              2976706.184
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0043",
+        "block": "A3",
+        "owner": "Kailash Singh Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-91057491-0043"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574362.423,
+              2976734.82
+            ],
+            [
+              574362.462,
+              2976758.443
+            ],
+            [
+              574409.347,
+              2976761.299
+            ],
+            [
+              574408.957,
+              2976736.714
+            ],
+            [
+              574362.423,
+              2976734.82
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0044",
+        "block": "A3",
+        "owner": "Mahesh Rathore",
+        "ulpin_ready_id": "SYN-RJ-91007494-0044"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574448.98,
+              2976665.637
+            ],
+            [
+              574396.893,
+              2976665.617
+            ],
+            [
+              574392.772,
+              2976707.591
+            ],
+            [
+              574448.155,
+              2976710.115
+            ],
+            [
+              574448.98,
+              2976665.637
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0045",
+        "block": "A3",
+        "owner": "Meera Das Gurjar",
+        "ulpin_ready_id": "SYN-RJ-90997490-0045"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574396.893,
+              2976665.617
+            ],
+            [
+              574362.252,
+              2976665.597
+            ],
+            [
+              574362.359,
+              2976706.184
+            ],
+            [
+              574392.772,
+              2976707.591
+            ],
+            [
+              574396.893,
+              2976665.617
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0046",
+        "block": "A3",
+        "owner": "Kamla Singh Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-91087507-0046"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574506.048,
+              2976768.358
+            ],
+            [
+              574508.814,
+              2976806.192
+            ],
+            [
+              574578.725,
+              2976805.319
+            ],
+            [
+              574578.656,
+              2976766.784
+            ],
+            [
+              574506.048,
+              2976768.358
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0047",
+        "block": "A3",
+        "owner": "Geeta Gurjar",
+        "ulpin_ready_id": "SYN-RJ-91127507-0047"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574508.814,
+              2976806.192
+            ],
+            [
+              574511.754,
+              2976846.354
+            ],
+            [
+              574578.806,
+              2976844.834
+            ],
+            [
+              574578.725,
+              2976805.319
+            ],
+            [
+              574508.814,
+              2976806.192
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0048",
+        "block": "A3",
+        "owner": "Mahesh Bairwa",
+        "ulpin_ready_id": "SYN-RJ-91097500-0048"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574447.019,
+              2976769.611
+            ],
+            [
+              574446.223,
+              2976810.34
+            ],
+            [
+              574509.008,
+              2976808.785
+            ],
+            [
+              574506.048,
+              2976768.358
+            ],
+            [
+              574447.019,
+              2976769.611
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0049",
+        "block": "A3",
+        "owner": "Hanuman Singh Sharma",
+        "ulpin_ready_id": "SYN-RJ-91127499-0049"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574445.489,
+              2976847.798
+            ],
+            [
+              574479.253,
+              2976847.067
+            ],
+            [
+              574476.076,
+              2976809.605
+            ],
+            [
+              574446.223,
+              2976810.34
+            ],
+            [
+              574445.489,
+              2976847.798
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0050",
+        "block": "A3",
+        "owner": "Hanuman Sharma",
+        "ulpin_ready_id": "SYN-RJ-91127502-0050"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574479.253,
+              2976847.067
+            ],
+            [
+              574511.754,
+              2976846.354
+            ],
+            [
+              574509.008,
+              2976808.785
+            ],
+            [
+              574476.076,
+              2976809.605
+            ],
+            [
+              574479.253,
+              2976847.067
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0051",
+        "block": "A3",
+        "owner": "Lakhan Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-91007507-0051"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574521.296,
+              2976665.632
+            ],
+            [
+              574523.519,
+              2976720.697
+            ],
+            [
+              574578.558,
+              2976720.437
+            ],
+            [
+              574578.42,
+              2976665.63
+            ],
+            [
+              574521.296,
+              2976665.632
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0052",
+        "block": "A3",
+        "owner": "Prakash Das Prajapat",
+        "ulpin_ready_id": "SYN-RJ-91057508-0052"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574523.519,
+              2976720.697
+            ],
+            [
+              574525.404,
+              2976767.938
+            ],
+            [
+              574578.656,
+              2976766.784
+            ],
+            [
+              574578.558,
+              2976720.437
+            ],
+            [
+              574523.519,
+              2976720.697
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0053",
+        "block": "A3",
+        "owner": "Laxmi Devi Rathore",
+        "ulpin_ready_id": "SYN-RJ-91007499-0053"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574447.848,
+              2976726.324
+            ],
+            [
+              574482.065,
+              2976727.002
+            ],
+            [
+              574480.405,
+              2976665.641
+            ],
+            [
+              574448.98,
+              2976665.637
+            ],
+            [
+              574447.848,
+              2976726.324
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0054",
+        "block": "A3",
+        "owner": "Dinesh Ram Meena",
+        "ulpin_ready_id": "SYN-RJ-91007503-0054"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574482.065,
+              2976727.002
+            ],
+            [
+              574523.807,
+              2976727.811
+            ],
+            [
+              574521.296,
+              2976665.632
+            ],
+            [
+              574480.405,
+              2976665.641
+            ],
+            [
+              574482.065,
+              2976727.002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0055",
+        "block": "A3",
+        "owner": "Geeta Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-91057499-0055"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574447.019,
+              2976769.611
+            ],
+            [
+              574479.843,
+              2976768.914
+            ],
+            [
+              574478.02,
+              2976726.926
+            ],
+            [
+              574447.848,
+              2976726.324
+            ],
+            [
+              574447.019,
+              2976769.611
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0056",
+        "block": "A3",
+        "owner": "Bhagwan Devi Meena",
+        "ulpin_ready_id": "SYN-RJ-91057503-0056"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574479.843,
+              2976768.914
+            ],
+            [
+              574525.404,
+              2976767.938
+            ],
+            [
+              574523.807,
+              2976727.811
+            ],
+            [
+              574478.02,
+              2976726.926
+            ],
+            [
+              574479.843,
+              2976768.914
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0057",
+        "block": "A4",
+        "owner": "Ramdev Jat",
+        "ulpin_ready_id": "SYN-RJ-91087519-0057"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574640.823,
+              2976766.434
+            ],
+            [
+              574641.81,
+              2976798.325
+            ],
+            [
+              574690.629,
+              2976794.198
+            ],
+            [
+              574691.674,
+              2976762.107
+            ],
+            [
+              574640.823,
+              2976766.434
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0058",
+        "block": "A4",
+        "owner": "Mahesh Choudhary",
+        "ulpin_ready_id": "SYN-RJ-91117519-0058"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574641.81,
+              2976798.325
+            ],
+            [
+              574643.299,
+              2976845.77
+            ],
+            [
+              574688.959,
+              2976845.607
+            ],
+            [
+              574690.629,
+              2976794.198
+            ],
+            [
+              574641.81,
+              2976798.325
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0059",
+        "block": "A4",
+        "owner": "Kamla Singh Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-91087514-0059"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574590.626,
+              2976770.707
+            ],
+            [
+              574591.017,
+              2976802.619
+            ],
+            [
+              574641.913,
+              2976801.527
+            ],
+            [
+              574640.823,
+              2976766.434
+            ],
+            [
+              574590.626,
+              2976770.707
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0060",
+        "block": "A4",
+        "owner": "Geeta Ram Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-91127513-0060"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574591.549,
+              2976845.946
+            ],
+            [
+              574617.842,
+              2976845.852
+            ],
+            [
+              574618.951,
+              2976802.018
+            ],
+            [
+              574591.017,
+              2976802.619
+            ],
+            [
+              574591.549,
+              2976845.946
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0061",
+        "block": "A4",
+        "owner": "Sunita Singh Bairwa",
+        "ulpin_ready_id": "SYN-RJ-91127516-0061"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574617.842,
+              2976845.852
+            ],
+            [
+              574643.299,
+              2976845.77
+            ],
+            [
+              574641.913,
+              2976801.527
+            ],
+            [
+              574618.951,
+              2976802.018
+            ],
+            [
+              574617.842,
+              2976845.852
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0062",
+        "block": "A4",
+        "owner": "Narayan Devi Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-90997520-0062"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574651.055,
+              2976666.635
+            ],
+            [
+              574651.353,
+              2976713.158
+            ],
+            [
+              574693.394,
+              2976709.289
+            ],
+            [
+              574694.793,
+              2976665.937
+            ],
+            [
+              574651.055,
+              2976666.635
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0063",
+        "block": "A4",
+        "owner": "Mohan Yadav",
+        "ulpin_ready_id": "SYN-RJ-91047520-0063"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574651.353,
+              2976713.158
+            ],
+            [
+              574651.657,
+              2976765.513
+            ],
+            [
+              574691.674,
+              2976762.107
+            ],
+            [
+              574693.394,
+              2976709.289
+            ],
+            [
+              574651.353,
+              2976713.158
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0064",
+        "block": "A4",
+        "owner": "Kamla Jat",
+        "ulpin_ready_id": "SYN-RJ-91007513-0064"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574590.113,
+              2976728.703
+            ],
+            [
+              574620.017,
+              2976725.05
+            ],
+            [
+              574616.928,
+              2976667.18
+            ],
+            [
+              574589.341,
+              2976667.621
+            ],
+            [
+              574590.113,
+              2976728.703
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0065",
+        "block": "A4",
+        "owner": "Mahesh Ram Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-91007516-0065"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574620.017,
+              2976725.05
+            ],
+            [
+              574651.396,
+              2976721.217
+            ],
+            [
+              574651.055,
+              2976666.635
+            ],
+            [
+              574616.928,
+              2976667.18
+            ],
+            [
+              574620.017,
+              2976725.05
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0066",
+        "block": "A4",
+        "owner": "Kamla Bairwa",
+        "ulpin_ready_id": "SYN-RJ-91057513-0066"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574590.626,
+              2976770.707
+            ],
+            [
+              574614.178,
+              2976768.699
+            ],
+            [
+              574615.729,
+              2976725.567
+            ],
+            [
+              574590.113,
+              2976728.703
+            ],
+            [
+              574590.626,
+              2976770.707
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0067",
+        "block": "A4",
+        "owner": "Dinesh Chand Verma",
+        "ulpin_ready_id": "SYN-RJ-91057516-0067"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574614.178,
+              2976768.699
+            ],
+            [
+              574651.657,
+              2976765.513
+            ],
+            [
+              574651.396,
+              2976721.217
+            ],
+            [
+              574615.729,
+              2976725.567
+            ],
+            [
+              574614.178,
+              2976768.699
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0068",
+        "block": "A4",
+        "owner": "Pushpa Chand Choudhary",
+        "ulpin_ready_id": "SYN-RJ-91077529-0068"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574745.135,
+              2976797.774
+            ],
+            [
+              574778.891,
+              2976795.478
+            ],
+            [
+              574777.281,
+              2976740.741
+            ],
+            [
+              574746.665,
+              2976742.976
+            ],
+            [
+              574745.135,
+              2976797.774
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0069",
+        "block": "A4",
+        "owner": "Gopal Ram Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-91067532-0069"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574778.891,
+              2976795.478
+            ],
+            [
+              574810.402,
+              2976793.336
+            ],
+            [
+              574809.602,
+              2976738.395
+            ],
+            [
+              574777.281,
+              2976740.741
+            ],
+            [
+              574778.891,
+              2976795.478
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0070",
+        "block": "A4",
+        "owner": "Savitri Jat",
+        "ulpin_ready_id": "SYN-RJ-91117529-0070"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574743.812,
+              2976845.431
+            ],
+            [
+              574779.132,
+              2976845.319
+            ],
+            [
+              574779.811,
+              2976795.417
+            ],
+            [
+              574745.135,
+              2976797.774
+            ],
+            [
+              574743.812,
+              2976845.431
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0071",
+        "block": "A4",
+        "owner": "Bhanwar Ram Gurjar",
+        "ulpin_ready_id": "SYN-RJ-91117532-0071"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574779.132,
+              2976845.319
+            ],
+            [
+              574811.17,
+              2976845.234
+            ],
+            [
+              574810.402,
+              2976793.336
+            ],
+            [
+              574779.811,
+              2976795.417
+            ],
+            [
+              574779.132,
+              2976845.319
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0072",
+        "block": "A4",
+        "owner": "Sunita Devi Yadav",
+        "ulpin_ready_id": "SYN-RJ-91067524-0072"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574692.169,
+              2976746.976
+            ],
+            [
+              574690.812,
+              2976788.584
+            ],
+            [
+              574745.539,
+              2976783.282
+            ],
+            [
+              574746.665,
+              2976742.976
+            ],
+            [
+              574692.169,
+              2976746.976
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0073",
+        "block": "A4",
+        "owner": "Mohan Choudhary",
+        "ulpin_ready_id": "SYN-RJ-91097524-0073"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574690.812,
+              2976788.584
+            ],
+            [
+              574690.092,
+              2976810.678
+            ],
+            [
+              574744.841,
+              2976808.305
+            ],
+            [
+              574745.539,
+              2976783.282
+            ],
+            [
+              574690.812,
+              2976788.584
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0074",
+        "block": "A4",
+        "owner": "Geeta Verma",
+        "ulpin_ready_id": "SYN-RJ-91127524-0074"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574690.092,
+              2976810.678
+            ],
+            [
+              574688.959,
+              2976845.607
+            ],
+            [
+              574743.812,
+              2976845.431
+            ],
+            [
+              574744.841,
+              2976808.305
+            ],
+            [
+              574690.092,
+              2976810.678
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0075",
+        "block": "A4",
+        "owner": "Rukmani Chand Verma",
+        "ulpin_ready_id": "SYN-RJ-90997530-0075"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574750.348,
+              2976665.075
+            ],
+            [
+              574751.6,
+              2976702.017
+            ],
+            [
+              574809.012,
+              2976698.537
+            ],
+            [
+              574808.503,
+              2976664.197
+            ],
+            [
+              574750.348,
+              2976665.075
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0076",
+        "block": "A4",
+        "owner": "Kailash Ram Sharma",
+        "ulpin_ready_id": "SYN-RJ-91027531-0076"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574751.6,
+              2976702.017
+            ],
+            [
+              574752.966,
+              2976742.518
+            ],
+            [
+              574809.602,
+              2976738.395
+            ],
+            [
+              574809.012,
+              2976698.537
+            ],
+            [
+              574751.6,
+              2976702.017
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0077",
+        "block": "A4",
+        "owner": "Pushpa Das Prajapat",
+        "ulpin_ready_id": "SYN-RJ-90997525-0077"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574694.793,
+              2976665.937
+            ],
+            [
+              574693.33,
+              2976711.12
+            ],
+            [
+              574751.694,
+              2976704.777
+            ],
+            [
+              574750.348,
+              2976665.075
+            ],
+            [
+              574694.793,
+              2976665.937
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0078",
+        "block": "A4",
+        "owner": "Suresh Singh Yadav",
+        "ulpin_ready_id": "SYN-RJ-91037523-0078"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574692.169,
+              2976746.976
+            ],
+            [
+              574723.905,
+              2976744.647
+            ],
+            [
+              574726.09,
+              2976707.551
+            ],
+            [
+              574693.33,
+              2976711.12
+            ],
+            [
+              574692.169,
+              2976746.976
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0079",
+        "block": "A4",
+        "owner": "Rukmani Devi Choudhary",
+        "ulpin_ready_id": "SYN-RJ-91037526-0079"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574723.905,
+              2976744.647
+            ],
+            [
+              574752.966,
+              2976742.518
+            ],
+            [
+              574751.694,
+              2976704.777
+            ],
+            [
+              574726.09,
+              2976707.551
+            ],
+            [
+              574723.905,
+              2976744.647
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0080",
+        "block": "B1",
+        "owner": "Sunita Chand Choudhary",
+        "ulpin_ready_id": "SYN-RJ-90917450-0080"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573960.372,
+              2976611.721
+            ],
+            [
+              573995.661,
+              2976611.864
+            ],
+            [
+              573997.477,
+              2976566.854
+            ],
+            [
+              573960.645,
+              2976563.938
+            ],
+            [
+              573960.372,
+              2976611.721
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0081",
+        "block": "B1",
+        "owner": "Mahesh Singh Gurjar",
+        "ulpin_ready_id": "SYN-RJ-90917453-0081"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573995.661,
+              2976611.864
+            ],
+            [
+              574029.148,
+              2976612.013
+            ],
+            [
+              574028.517,
+              2976569.318
+            ],
+            [
+              573997.477,
+              2976566.854
+            ],
+            [
+              573995.661,
+              2976611.864
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0082",
+        "block": "B1",
+        "owner": "Geeta Chand Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90957450-0082"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573960.115,
+              2976651.527
+            ],
+            [
+              573996.954,
+              2976652.245
+            ],
+            [
+              573996.611,
+              2976611.875
+            ],
+            [
+              573960.372,
+              2976611.721
+            ],
+            [
+              573960.115,
+              2976651.527
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0083",
+        "block": "B1",
+        "owner": "Sunita Bairwa",
+        "ulpin_ready_id": "SYN-RJ-90957453-0083"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573996.954,
+              2976652.245
+            ],
+            [
+              574029.729,
+              2976652.906
+            ],
+            [
+              574029.148,
+              2976612.013
+            ],
+            [
+              573996.611,
+              2976611.875
+            ],
+            [
+              573996.954,
+              2976652.245
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0084",
+        "block": "B1",
+        "owner": "Kamla Ram Verma",
+        "ulpin_ready_id": "SYN-RJ-90907445-0084"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573900.367,
+              2976559.177
+            ],
+            [
+              573900.113,
+              2976603.883
+            ],
+            [
+              573960.39,
+              2976608.245
+            ],
+            [
+              573960.645,
+              2976563.938
+            ],
+            [
+              573900.367,
+              2976559.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0085",
+        "block": "B1",
+        "owner": "Gopal Kumar Yadav",
+        "ulpin_ready_id": "SYN-RJ-90947445-0085"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573900.113,
+              2976603.883
+            ],
+            [
+              573899.819,
+              2976650.348
+            ],
+            [
+              573960.115,
+              2976651.527
+            ],
+            [
+              573960.39,
+              2976608.245
+            ],
+            [
+              573900.113,
+              2976603.883
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0086",
+        "block": "B1",
+        "owner": "Santosh Singh Sharma",
+        "ulpin_ready_id": "SYN-RJ-90827452-0086"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573966.544,
+              2976470.764
+            ],
+            [
+              573968.927,
+              2976517.099
+            ],
+            [
+              574027.764,
+              2976519.783
+            ],
+            [
+              574027.025,
+              2976470.634
+            ],
+            [
+              573966.544,
+              2976470.764
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0087",
+        "block": "B1",
+        "owner": "Sunita Verma",
+        "ulpin_ready_id": "SYN-RJ-90877451-0087"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573971.378,
+              2976564.784
+            ],
+            [
+              574005.069,
+              2976567.452
+            ],
+            [
+              574002.836,
+              2976518.647
+            ],
+            [
+              573968.927,
+              2976517.099
+            ],
+            [
+              573971.378,
+              2976564.784
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0088",
+        "block": "B1",
+        "owner": "Lakhan Ram Verma",
+        "ulpin_ready_id": "SYN-RJ-90877454-0088"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574005.069,
+              2976567.452
+            ],
+            [
+              574028.517,
+              2976569.318
+            ],
+            [
+              574027.764,
+              2976519.783
+            ],
+            [
+              574002.836,
+              2976518.647
+            ],
+            [
+              574005.069,
+              2976567.452
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0089",
+        "block": "B1",
+        "owner": "Suresh Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90827443-0089"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573900.585,
+              2976518.753
+            ],
+            [
+              573930.491,
+              2976520.725
+            ],
+            [
+              573928.944,
+              2976470.851
+            ],
+            [
+              573900.847,
+              2976470.921
+            ],
+            [
+              573900.585,
+              2976518.753
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0090",
+        "block": "B1",
+        "owner": "Dinesh Jat",
+        "ulpin_ready_id": "SYN-RJ-90837447-0090"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573930.491,
+              2976520.725
+            ],
+            [
+              573969.242,
+              2976523.285
+            ],
+            [
+              573966.544,
+              2976470.764
+            ],
+            [
+              573928.944,
+              2976470.851
+            ],
+            [
+              573930.491,
+              2976520.725
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0091",
+        "block": "B1",
+        "owner": "Laxmi Verma",
+        "ulpin_ready_id": "SYN-RJ-90877443-0091"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573900.367,
+              2976559.177
+            ],
+            [
+              573933.036,
+              2976561.754
+            ],
+            [
+              573931.211,
+              2976520.775
+            ],
+            [
+              573900.585,
+              2976518.753
+            ],
+            [
+              573900.367,
+              2976559.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0092",
+        "block": "B1",
+        "owner": "Kamla Das Saini",
+        "ulpin_ready_id": "SYN-RJ-90877447-0092"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573933.036,
+              2976561.754
+            ],
+            [
+              573971.378,
+              2976564.784
+            ],
+            [
+              573969.242,
+              2976523.285
+            ],
+            [
+              573931.211,
+              2976520.775
+            ],
+            [
+              573933.036,
+              2976561.754
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0093",
+        "block": "B1",
+        "owner": "Kamla Devi Gurjar",
+        "ulpin_ready_id": "SYN-RJ-90917462-0093"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574080.261,
+              2976567.607
+            ],
+            [
+              574081.503,
+              2976603.412
+            ],
+            [
+              574120.382,
+              2976601.916
+            ],
+            [
+              574120.111,
+              2976570.19
+            ],
+            [
+              574080.261,
+              2976567.607
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0094",
+        "block": "B1",
+        "owner": "Pushpa Ram Gurjar",
+        "ulpin_ready_id": "SYN-RJ-90947462-0094"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574081.503,
+              2976603.412
+            ],
+            [
+              574083.235,
+              2976653.981
+            ],
+            [
+              574120.811,
+              2976654.736
+            ],
+            [
+              574120.382,
+              2976601.916
+            ],
+            [
+              574081.503,
+              2976603.412
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0095",
+        "block": "B1",
+        "owner": "Mahesh Saini",
+        "ulpin_ready_id": "SYN-RJ-90917457-0095"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574028.437,
+              2976564.25
+            ],
+            [
+              574029.072,
+              2976607.164
+            ],
+            [
+              574081.734,
+              2976610.193
+            ],
+            [
+              574080.261,
+              2976567.607
+            ],
+            [
+              574028.437,
+              2976564.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0096",
+        "block": "B1",
+        "owner": "Shyam Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90947458-0096"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574029.072,
+              2976607.164
+            ],
+            [
+              574029.729,
+              2976652.906
+            ],
+            [
+              574083.235,
+              2976653.981
+            ],
+            [
+              574081.734,
+              2976610.193
+            ],
+            [
+              574075.732,
+              2976604.379
+            ],
+            [
+              574035.702,
+              2976602.079
+            ],
+            [
+              574029.072,
+              2976607.164
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0097",
+        "block": "B1",
+        "owner": "Bhanwar Jat",
+        "ulpin_ready_id": "SYN-RJ-90877461-0097"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574119.703,
+              2976524.39
+            ],
+            [
+              574069.353,
+              2976525.225
+            ],
+            [
+              574065.287,
+              2976566.637
+            ],
+            [
+              574120.111,
+              2976570.19
+            ],
+            [
+              574119.703,
+              2976524.39
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0098",
+        "block": "B1",
+        "owner": "Savitri Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90877457-0098"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574069.353,
+              2976525.225
+            ],
+            [
+              574027.858,
+              2976525.912
+            ],
+            [
+              574028.437,
+              2976564.25
+            ],
+            [
+              574065.287,
+              2976566.637
+            ],
+            [
+              574069.353,
+              2976525.225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0099",
+        "block": "B1",
+        "owner": "Pushpa Ram Bairwa",
+        "ulpin_ready_id": "SYN-RJ-90837461-0099"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574119.216,
+              2976470.445
+            ],
+            [
+              574070.401,
+              2976470.544
+            ],
+            [
+              574071.314,
+              2976525.195
+            ],
+            [
+              574119.703,
+              2976524.39
+            ],
+            [
+              574119.216,
+              2976470.445
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0100",
+        "block": "B1",
+        "owner": "Prakash Rathore",
+        "ulpin_ready_id": "SYN-RJ-90837457-0100"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574070.401,
+              2976470.544
+            ],
+            [
+              574027.025,
+              2976470.634
+            ],
+            [
+              574027.858,
+              2976525.912
+            ],
+            [
+              574071.314,
+              2976525.195
+            ],
+            [
+              574070.401,
+              2976470.544
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0101",
+        "block": "B2",
+        "owner": "Santosh Devi Yadav",
+        "ulpin_ready_id": "SYN-RJ-90927476-0101"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574214.124,
+              2976577.868
+            ],
+            [
+              574211.712,
+              2976619.213
+            ],
+            [
+              574263.822,
+              2976619.25
+            ],
+            [
+              574264.948,
+              2976580.413
+            ],
+            [
+              574214.124,
+              2976577.868
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0102",
+        "block": "B2",
+        "owner": "Sunita Chand Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90957476-0102"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574211.712,
+              2976619.213
+            ],
+            [
+              574209.63,
+              2976654.724
+            ],
+            [
+              574262.794,
+              2976654.606
+            ],
+            [
+              574263.822,
+              2976619.25
+            ],
+            [
+              574211.712,
+              2976619.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0103",
+        "block": "B2",
+        "owner": "Laxmi Devi Meena",
+        "ulpin_ready_id": "SYN-RJ-90917471-0103"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574169.329,
+              2976575.61
+            ],
+            [
+              574168.916,
+              2976610.544
+            ],
+            [
+              574212.146,
+              2976611.783
+            ],
+            [
+              574214.124,
+              2976577.868
+            ],
+            [
+              574169.329,
+              2976575.61
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0104",
+        "block": "B2",
+        "owner": "Suresh Ram Jat",
+        "ulpin_ready_id": "SYN-RJ-90957471-0104"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574168.916,
+              2976610.544
+            ],
+            [
+              574168.386,
+              2976654.8
+            ],
+            [
+              574209.63,
+              2976654.724
+            ],
+            [
+              574212.146,
+              2976611.783
+            ],
+            [
+              574168.916,
+              2976610.544
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0105",
+        "block": "B2",
+        "owner": "Narayan Das Gurjar",
+        "ulpin_ready_id": "SYN-RJ-90917467-0105"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574132.783,
+              2976573.773
+            ],
+            [
+              574132.652,
+              2976605.874
+            ],
+            [
+              574136.432,
+              2976611.519
+            ],
+            [
+              574164.002,
+              2976614.579
+            ],
+            [
+              574168.924,
+              2976609.903
+            ],
+            [
+              574169.329,
+              2976575.61
+            ],
+            [
+              574132.783,
+              2976573.773
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0106",
+        "block": "B2",
+        "owner": "Gopal Kumar Prajapat",
+        "ulpin_ready_id": "SYN-RJ-90957467-0106"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574132.652,
+              2976605.874
+            ],
+            [
+              574132.435,
+              2976654.867
+            ],
+            [
+              574168.386,
+              2976654.8
+            ],
+            [
+              574168.924,
+              2976609.903
+            ],
+            [
+              574132.652,
+              2976605.874
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0107",
+        "block": "B2",
+        "owner": "Ramesh Saini",
+        "ulpin_ready_id": "SYN-RJ-90827475-0107"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574195.127,
+              2976473.228
+            ],
+            [
+              574192.152,
+              2976512.644
+            ],
+            [
+              574266.825,
+              2976514.482
+            ],
+            [
+              574267.998,
+              2976473.424
+            ],
+            [
+              574195.127,
+              2976473.228
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0108",
+        "block": "B2",
+        "owner": "Narayan Lal Meena",
+        "ulpin_ready_id": "SYN-RJ-90877473-0108"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574187.351,
+              2976576.523
+            ],
+            [
+              574221.445,
+              2976578.229
+            ],
+            [
+              574223.8,
+              2976513.425
+            ],
+            [
+              574192.152,
+              2976512.644
+            ],
+            [
+              574187.351,
+              2976576.523
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0109",
+        "block": "B2",
+        "owner": "Geeta Rathore",
+        "ulpin_ready_id": "SYN-RJ-90887476-0109"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574264.948,
+              2976580.413
+            ],
+            [
+              574266.023,
+              2976542.757
+            ],
+            [
+              574222.815,
+              2976540.393
+            ],
+            [
+              574221.445,
+              2976578.229
+            ],
+            [
+              574264.948,
+              2976580.413
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0110",
+        "block": "B2",
+        "owner": "Lakhan Ram Saini",
+        "ulpin_ready_id": "SYN-RJ-90857477-0110"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574266.023,
+              2976542.757
+            ],
+            [
+              574266.825,
+              2976514.482
+            ],
+            [
+              574223.8,
+              2976513.425
+            ],
+            [
+              574222.815,
+              2976540.393
+            ],
+            [
+              574266.023,
+              2976542.757
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0111",
+        "block": "B2",
+        "owner": "Laxmi Saini",
+        "ulpin_ready_id": "SYN-RJ-90827468-0111"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574133.153,
+              2976473.058
+            ],
+            [
+              574132.989,
+              2976516.153
+            ],
+            [
+              574191.7,
+              2976518.689
+            ],
+            [
+              574195.127,
+              2976473.228
+            ],
+            [
+              574133.153,
+              2976473.058
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0112",
+        "block": "B2",
+        "owner": "Geeta Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-90877468-0112"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574132.989,
+              2976516.153
+            ],
+            [
+              574132.783,
+              2976573.773
+            ],
+            [
+              574187.351,
+              2976576.523
+            ],
+            [
+              574191.7,
+              2976518.689
+            ],
+            [
+              574132.989,
+              2976516.153
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0113",
+        "block": "B2",
+        "owner": "Sunita Singh Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-90947485-0113"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574351.296,
+              2976600.54
+            ],
+            [
+              574309.935,
+              2976599.175
+            ],
+            [
+              574309.3,
+              2976654.491
+            ],
+            [
+              574351.707,
+              2976654.382
+            ],
+            [
+              574351.296,
+              2976600.54
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0114",
+        "block": "B2",
+        "owner": "Hanuman Prajapat",
+        "ulpin_ready_id": "SYN-RJ-90937481-0114"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574264.453,
+              2976597.662
+            ],
+            [
+              574263.643,
+              2976625.632
+            ],
+            [
+              574309.64,
+              2976624.947
+            ],
+            [
+              574309.935,
+              2976599.175
+            ],
+            [
+              574264.453,
+              2976597.662
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0115",
+        "block": "B2",
+        "owner": "Pushpa Jat",
+        "ulpin_ready_id": "SYN-RJ-90957481-0115"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574263.643,
+              2976625.632
+            ],
+            [
+              574262.794,
+              2976654.606
+            ],
+            [
+              574309.3,
+              2976654.491
+            ],
+            [
+              574309.64,
+              2976624.947
+            ],
+            [
+              574263.643,
+              2976625.632
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0116",
+        "block": "B2",
+        "owner": "Ramesh Lal Yadav",
+        "ulpin_ready_id": "SYN-RJ-90897485-0116"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574350.82,
+              2976544.072
+            ],
+            [
+              574312.892,
+              2976545.428
+            ],
+            [
+              574312.384,
+              2976599.255
+            ],
+            [
+              574351.296,
+              2976600.54
+            ],
+            [
+              574350.82,
+              2976544.072
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0117",
+        "block": "B2",
+        "owner": "Bhanwar Chand Jat",
+        "ulpin_ready_id": "SYN-RJ-90897481-0117"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574312.892,
+              2976545.428
+            ],
+            [
+              574265.903,
+              2976547.113
+            ],
+            [
+              574264.453,
+              2976597.662
+            ],
+            [
+              574312.384,
+              2976599.255
+            ],
+            [
+              574312.892,
+              2976545.428
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0118",
+        "block": "B2",
+        "owner": "Bhanwar Lal Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90837486-0118"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574350.203,
+              2976473.642
+            ],
+            [
+              574317.573,
+              2976473.559
+            ],
+            [
+              574321.324,
+              2976545.125
+            ],
+            [
+              574350.82,
+              2976544.072
+            ],
+            [
+              574350.203,
+              2976473.642
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0119",
+        "block": "B2",
+        "owner": "Gopal Kumar Verma",
+        "ulpin_ready_id": "SYN-RJ-90827481-0119"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574267.998,
+              2976473.424
+            ],
+            [
+              574266.77,
+              2976516.444
+            ],
+            [
+              574319.756,
+              2976515.302
+            ],
+            [
+              574317.573,
+              2976473.559
+            ],
+            [
+              574267.998,
+              2976473.424
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0120",
+        "block": "B2",
+        "owner": "Ramesh Yadav",
+        "ulpin_ready_id": "SYN-RJ-90857481-0120"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574266.77,
+              2976516.444
+            ],
+            [
+              574265.903,
+              2976547.113
+            ],
+            [
+              574321.324,
+              2976545.125
+            ],
+            [
+              574319.756,
+              2976515.302
+            ],
+            [
+              574266.77,
+              2976516.444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0121",
+        "block": "B3",
+        "owner": "Ramdev Chand Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90947496-0121"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574456.77,
+              2976603.156
+            ],
+            [
+              574415.461,
+              2976602.018
+            ],
+            [
+              574415.7,
+              2976650.772
+            ],
+            [
+              574453.624,
+              2976650.467
+            ],
+            [
+              574456.77,
+              2976603.156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0122",
+        "block": "B3",
+        "owner": "Rukmani Yadav",
+        "ulpin_ready_id": "SYN-RJ-90947491-0122"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574415.461,
+              2976602.018
+            ],
+            [
+              574360.224,
+              2976600.487
+            ],
+            [
+              574359.45,
+              2976651.223
+            ],
+            [
+              574415.7,
+              2976650.772
+            ],
+            [
+              574415.461,
+              2976602.018
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0123",
+        "block": "B3",
+        "owner": "Lakhan Meena",
+        "ulpin_ready_id": "SYN-RJ-90897496-0123"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574460.671,
+              2976544.298
+            ],
+            [
+              574412.74,
+              2976546.457
+            ],
+            [
+              574415.041,
+              2976602.008
+            ],
+            [
+              574456.77,
+              2976603.156
+            ],
+            [
+              574460.671,
+              2976544.298
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0124",
+        "block": "B3",
+        "owner": "Hanuman Devi Meena",
+        "ulpin_ready_id": "SYN-RJ-90897493-0124"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574412.74,
+              2976546.457
+            ],
+            [
+              574390.876,
+              2976547.45
+            ],
+            [
+              574394.336,
+              2976601.437
+            ],
+            [
+              574415.041,
+              2976602.008
+            ],
+            [
+              574412.74,
+              2976546.457
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0125",
+        "block": "B3",
+        "owner": "Narayan Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90897490-0125"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574390.876,
+              2976547.45
+            ],
+            [
+              574360.99,
+              2976548.796
+            ],
+            [
+              574360.224,
+              2976600.487
+            ],
+            [
+              574394.336,
+              2976601.437
+            ],
+            [
+              574390.876,
+              2976547.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0126",
+        "block": "B3",
+        "owner": "Kamla Singh Sharma",
+        "ulpin_ready_id": "SYN-RJ-90827495-0126"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574401.92,
+              2976473.114
+            ],
+            [
+              574400.951,
+              2976506.702
+            ],
+            [
+              574463.198,
+              2976506.14
+            ],
+            [
+              574465.406,
+              2976472.633
+            ],
+            [
+              574401.92,
+              2976473.114
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0127",
+        "block": "B3",
+        "owner": "Hanuman Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90857495-0127"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574400.951,
+              2976506.702
+            ],
+            [
+              574399.797,
+              2976547.045
+            ],
+            [
+              574460.671,
+              2976544.298
+            ],
+            [
+              574463.198,
+              2976506.14
+            ],
+            [
+              574400.951,
+              2976506.702
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0128",
+        "block": "B3",
+        "owner": "Laxmi Devi Jat",
+        "ulpin_ready_id": "SYN-RJ-90847490-0128"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574401.92,
+              2976473.114
+            ],
+            [
+              574362.074,
+              2976473.426
+            ],
+            [
+              574360.99,
+              2976548.796
+            ],
+            [
+              574399.797,
+              2976547.045
+            ],
+            [
+              574401.92,
+              2976473.114
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0129",
+        "block": "B3",
+        "owner": "Laxmi Yadav",
+        "ulpin_ready_id": "SYN-RJ-90907506-0129"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574519.093,
+              2976606.62
+            ],
+            [
+              574551.524,
+              2976608.45
+            ],
+            [
+              574547.989,
+              2976556.775
+            ],
+            [
+              574518.055,
+              2976555.177
+            ],
+            [
+              574519.093,
+              2976606.62
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0130",
+        "block": "B3",
+        "owner": "Meera Chand Yadav",
+        "ulpin_ready_id": "SYN-RJ-90907509-0130"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574551.524,
+              2976608.45
+            ],
+            [
+              574580.706,
+              2976610.102
+            ],
+            [
+              574580.732,
+              2976558.524
+            ],
+            [
+              574547.989,
+              2976556.775
+            ],
+            [
+              574551.524,
+              2976608.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0131",
+        "block": "B3",
+        "owner": "Kamla Das Saini",
+        "ulpin_ready_id": "SYN-RJ-90947507-0131"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574519.093,
+              2976606.62
+            ],
+            [
+              574519.942,
+              2976649.909
+            ],
+            [
+              574580.661,
+              2976649.389
+            ],
+            [
+              574580.706,
+              2976610.102
+            ],
+            [
+              574519.093,
+              2976606.62
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0132",
+        "block": "B3",
+        "owner": "Dinesh Chand Gurjar",
+        "ulpin_ready_id": "SYN-RJ-90897500-0132"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574457.409,
+              2976593.685
+            ],
+            [
+              574494.352,
+              2976596.146
+            ],
+            [
+              574496.842,
+              2976554.056
+            ],
+            [
+              574460.155,
+              2976552.102
+            ],
+            [
+              574457.409,
+              2976593.685
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0133",
+        "block": "B3",
+        "owner": "Shyam Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90897503-0133"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574494.352,
+              2976596.146
+            ],
+            [
+              574518.917,
+              2976597.773
+            ],
+            [
+              574518.055,
+              2976555.177
+            ],
+            [
+              574496.842,
+              2976554.056
+            ],
+            [
+              574494.352,
+              2976596.146
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0134",
+        "block": "B3",
+        "owner": "Bhanwar Verma",
+        "ulpin_ready_id": "SYN-RJ-90947499-0134"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574453.624,
+              2976650.467
+            ],
+            [
+              574480.406,
+              2976650.235
+            ],
+            [
+              574479.465,
+              2976595.154
+            ],
+            [
+              574457.409,
+              2976593.685
+            ],
+            [
+              574453.624,
+              2976650.467
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0135",
+        "block": "B3",
+        "owner": "Mahesh Chand Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-90947502-0135"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574480.406,
+              2976650.235
+            ],
+            [
+              574519.942,
+              2976649.909
+            ],
+            [
+              574518.917,
+              2976597.773
+            ],
+            [
+              574479.465,
+              2976595.154
+            ],
+            [
+              574480.406,
+              2976650.235
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0136",
+        "block": "B3",
+        "owner": "Dinesh Lal Gurjar",
+        "ulpin_ready_id": "SYN-RJ-90827505-0136"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574506.834,
+              2976508.624
+            ],
+            [
+              574552.526,
+              2976509.842
+            ],
+            [
+              574554.514,
+              2976471.977
+            ],
+            [
+              574509.362,
+              2976472.307
+            ],
+            [
+              574506.834,
+              2976508.624
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0137",
+        "block": "B3",
+        "owner": "Hanuman Kumar Saini",
+        "ulpin_ready_id": "SYN-RJ-90827509-0137"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574552.526,
+              2976509.842
+            ],
+            [
+              574580.747,
+              2976510.608
+            ],
+            [
+              574580.741,
+              2976471.786
+            ],
+            [
+              574554.514,
+              2976471.977
+            ],
+            [
+              574552.526,
+              2976509.842
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0138",
+        "block": "B3",
+        "owner": "Dinesh Chand Saini",
+        "ulpin_ready_id": "SYN-RJ-90857505-0138"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574503.633,
+              2976554.413
+            ],
+            [
+              574550.829,
+              2976556.924
+            ],
+            [
+              574554.297,
+              2976509.891
+            ],
+            [
+              574506.834,
+              2976508.624
+            ],
+            [
+              574503.633,
+              2976554.413
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0139",
+        "block": "B3",
+        "owner": "Bhagwan Prajapat",
+        "ulpin_ready_id": "SYN-RJ-90867509-0139"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574550.829,
+              2976556.924
+            ],
+            [
+              574580.732,
+              2976558.524
+            ],
+            [
+              574580.747,
+              2976510.608
+            ],
+            [
+              574554.297,
+              2976509.891
+            ],
+            [
+              574550.829,
+              2976556.924
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0140",
+        "block": "B3",
+        "owner": "Lakhan Das Yadav",
+        "ulpin_ready_id": "SYN-RJ-90827501-0140"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574465.406,
+              2976472.633
+            ],
+            [
+              574462.564,
+              2976515.603
+            ],
+            [
+              574506.067,
+              2976519.589
+            ],
+            [
+              574509.362,
+              2976472.307
+            ],
+            [
+              574465.406,
+              2976472.633
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0141",
+        "block": "B3",
+        "owner": "Laxmi Rathore",
+        "ulpin_ready_id": "SYN-RJ-90867501-0141"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574462.564,
+              2976515.603
+            ],
+            [
+              574460.155,
+              2976552.102
+            ],
+            [
+              574503.633,
+              2976554.413
+            ],
+            [
+              574506.067,
+              2976519.589
+            ],
+            [
+              574462.564,
+              2976515.603
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0142",
+        "block": "B4",
+        "owner": "Suresh Chand Saini",
+        "ulpin_ready_id": "SYN-RJ-90907521-0142"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574652.995,
+              2976561.775
+            ],
+            [
+              574655.037,
+              2976597.758
+            ],
+            [
+              574721.464,
+              2976596.813
+            ],
+            [
+              574720.138,
+              2976560.95
+            ],
+            [
+              574652.995,
+              2976561.775
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0143",
+        "block": "B4",
+        "owner": "Dinesh Saini",
+        "ulpin_ready_id": "SYN-RJ-90947521-0143"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574655.037,
+              2976597.758
+            ],
+            [
+              574658.117,
+              2976652.613
+            ],
+            [
+              574723.523,
+              2976653.173
+            ],
+            [
+              574721.464,
+              2976596.813
+            ],
+            [
+              574655.037,
+              2976597.758
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0144",
+        "block": "B4",
+        "owner": "Rukmani Yadav",
+        "ulpin_ready_id": "SYN-RJ-90907515-0144"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574589.351,
+              2976562.577
+            ],
+            [
+              574590.173,
+              2976600.531
+            ],
+            [
+              574655.037,
+              2976597.758
+            ],
+            [
+              574652.995,
+              2976561.775
+            ],
+            [
+              574589.351,
+              2976562.577
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0145",
+        "block": "B4",
+        "owner": "Prakash Saini",
+        "ulpin_ready_id": "SYN-RJ-90947513-0145"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574591.263,
+              2976652.063
+            ],
+            [
+              574626.488,
+              2976652.35
+            ],
+            [
+              574630.762,
+              2976645.609
+            ],
+            [
+              574627.762,
+              2976605.179
+            ],
+            [
+              574622.539,
+              2976599.142
+            ],
+            [
+              574590.173,
+              2976600.531
+            ],
+            [
+              574591.263,
+              2976652.063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0146",
+        "block": "B4",
+        "owner": "Gopal Chand Saini",
+        "ulpin_ready_id": "SYN-RJ-90947516-0146"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574626.488,
+              2976652.35
+            ],
+            [
+              574658.117,
+              2976652.613
+            ],
+            [
+              574655.037,
+              2976597.758
+            ],
+            [
+              574622.539,
+              2976599.142
+            ],
+            [
+              574626.488,
+              2976652.35
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0147",
+        "block": "B4",
+        "owner": "Lakhan Devi Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90827521-0147"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574659.039,
+              2976471.699
+            ],
+            [
+              574659.43,
+              2976514.361
+            ],
+            [
+              574718.38,
+              2976513.535
+            ],
+            [
+              574716.805,
+              2976471.695
+            ],
+            [
+              574659.039,
+              2976471.699
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0148",
+        "block": "B4",
+        "owner": "Ramesh Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90867520-0148"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574659.855,
+              2976561.685
+            ],
+            [
+              574693.657,
+              2976561.27
+            ],
+            [
+              574689.726,
+              2976513.935
+            ],
+            [
+              574659.43,
+              2976514.361
+            ],
+            [
+              574659.855,
+              2976561.685
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0149",
+        "block": "B4",
+        "owner": "Pushpa Saini",
+        "ulpin_ready_id": "SYN-RJ-90867523-0149"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574693.657,
+              2976561.27
+            ],
+            [
+              574720.138,
+              2976560.95
+            ],
+            [
+              574718.38,
+              2976513.535
+            ],
+            [
+              574689.726,
+              2976513.935
+            ],
+            [
+              574693.657,
+              2976561.27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0150",
+        "block": "B4",
+        "owner": "Ramdev Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-90827515-0150"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574587.335,
+              2976471.747
+            ],
+            [
+              574588.24,
+              2976512.059
+            ],
+            [
+              574659.392,
+              2976510.488
+            ],
+            [
+              574659.039,
+              2976471.699
+            ],
+            [
+              574587.335,
+              2976471.747
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0151",
+        "block": "B4",
+        "owner": "Prakash Rathore",
+        "ulpin_ready_id": "SYN-RJ-90867513-0151"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574589.351,
+              2976562.577
+            ],
+            [
+              574630.163,
+              2976562.056
+            ],
+            [
+              574629.784,
+              2976511.14
+            ],
+            [
+              574588.24,
+              2976512.059
+            ],
+            [
+              574589.351,
+              2976562.577
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0152",
+        "block": "B4",
+        "owner": "Narayan Ram Verma",
+        "ulpin_ready_id": "SYN-RJ-90867517-0152"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574630.163,
+              2976562.056
+            ],
+            [
+              574659.855,
+              2976561.685
+            ],
+            [
+              574659.392,
+              2976510.488
+            ],
+            [
+              574629.784,
+              2976511.14
+            ],
+            [
+              574630.163,
+              2976562.056
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0153",
+        "block": "B4",
+        "owner": "Gopal Yadav",
+        "ulpin_ready_id": "SYN-RJ-90947532-0153"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574810.943,
+              2976611.637
+            ],
+            [
+              574773.501,
+              2976612.328
+            ],
+            [
+              574772.46,
+              2976653.601
+            ],
+            [
+              574811.763,
+              2976653.963
+            ],
+            [
+              574810.943,
+              2976611.637
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0154",
+        "block": "B4",
+        "owner": "Sunita Saini",
+        "ulpin_ready_id": "SYN-RJ-90947527-0154"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574773.501,
+              2976612.328
+            ],
+            [
+              574722.07,
+              2976613.289
+            ],
+            [
+              574723.523,
+              2976653.173
+            ],
+            [
+              574772.46,
+              2976653.601
+            ],
+            [
+              574773.501,
+              2976612.328
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0155",
+        "block": "B4",
+        "owner": "Santosh Devi Verma",
+        "ulpin_ready_id": "SYN-RJ-90907532-0155"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574809.928,
+              2976560.502
+            ],
+            [
+              574774.955,
+              2976563.586
+            ],
+            [
+              574779.791,
+              2976612.21
+            ],
+            [
+              574810.943,
+              2976611.637
+            ],
+            [
+              574809.928,
+              2976560.502
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0156",
+        "block": "B4",
+        "owner": "Suresh Ram Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-90917527-0156"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574774.955,
+              2976563.586
+            ],
+            [
+              574720.42,
+              2976568.422
+            ],
+            [
+              574722.07,
+              2976613.289
+            ],
+            [
+              574779.791,
+              2976612.21
+            ],
+            [
+              574774.955,
+              2976563.586
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0157",
+        "block": "B4",
+        "owner": "Meera Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90817531-0157"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574759.959,
+              2976471.706
+            ],
+            [
+              574760.376,
+              2976492.776
+            ],
+            [
+              574808.563,
+              2976492.934
+            ],
+            [
+              574808.125,
+              2976471.728
+            ],
+            [
+              574759.959,
+              2976471.706
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0158",
+        "block": "B4",
+        "owner": "Ramesh Ram Choudhary",
+        "ulpin_ready_id": "SYN-RJ-90837531-0158"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574760.376,
+              2976492.776
+            ],
+            [
+              574761.023,
+              2976525.146
+            ],
+            [
+              574809.221,
+              2976525.125
+            ],
+            [
+              574808.563,
+              2976492.934
+            ],
+            [
+              574760.376,
+              2976492.776
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0159",
+        "block": "B4",
+        "owner": "Meera Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90867531-0159"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574761.023,
+              2976525.146
+            ],
+            [
+              574761.804,
+              2976564.756
+            ],
+            [
+              574809.928,
+              2976560.502
+            ],
+            [
+              574809.221,
+              2976525.125
+            ],
+            [
+              574761.023,
+              2976525.146
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0160",
+        "block": "B4",
+        "owner": "Geeta Jat",
+        "ulpin_ready_id": "SYN-RJ-90827526-0160"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574716.805,
+              2976471.695
+            ],
+            [
+              574718.566,
+              2976518.546
+            ],
+            [
+              574760.908,
+              2976519.196
+            ],
+            [
+              574759.959,
+              2976471.706
+            ],
+            [
+              574716.805,
+              2976471.695
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0161",
+        "block": "B4",
+        "owner": "Bhagwan Singh Saini",
+        "ulpin_ready_id": "SYN-RJ-90867526-0161"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574718.566,
+              2976518.546
+            ],
+            [
+              574720.42,
+              2976568.422
+            ],
+            [
+              574761.804,
+              2976564.756
+            ],
+            [
+              574760.908,
+              2976519.196
+            ],
+            [
+              574718.566,
+              2976518.546
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0162",
+        "block": "C1",
+        "owner": "Suresh Lal Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90747453-0162"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573990.842,
+              2976383.069
+            ],
+            [
+              573987.341,
+              2976426.484
+            ],
+            [
+              574030.826,
+              2976426.585
+            ],
+            [
+              574033.724,
+              2976380.491
+            ],
+            [
+              573990.842,
+              2976383.069
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0163",
+        "block": "C1",
+        "owner": "Dinesh Ram Prajapat",
+        "ulpin_ready_id": "SYN-RJ-90787453-0163"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573987.341,
+              2976426.484
+            ],
+            [
+              573984.819,
+              2976458.041
+            ],
+            [
+              574028.917,
+              2976457.154
+            ],
+            [
+              574030.826,
+              2976426.585
+            ],
+            [
+              573987.341,
+              2976426.484
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0164",
+        "block": "C1",
+        "owner": "Shyam Jat",
+        "ulpin_ready_id": "SYN-RJ-90767449-0164"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573990.842,
+              2976383.069
+            ],
+            [
+              573958.941,
+              2976385.0
+            ],
+            [
+              573954.588,
+              2976458.65
+            ],
+            [
+              573984.819,
+              2976458.041
+            ],
+            [
+              573990.842,
+              2976383.069
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0165",
+        "block": "C1",
+        "owner": "Lakhan Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90747445-0165"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573899.935,
+              2976388.566
+            ],
+            [
+              573899.644,
+              2976423.969
+            ],
+            [
+              573956.657,
+              2976423.325
+            ],
+            [
+              573958.941,
+              2976385.0
+            ],
+            [
+              573899.935,
+              2976388.566
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0166",
+        "block": "C1",
+        "owner": "Rukmani Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-90787445-0166"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573899.644,
+              2976423.969
+            ],
+            [
+              573899.366,
+              2976459.768
+            ],
+            [
+              573954.588,
+              2976458.65
+            ],
+            [
+              573956.657,
+              2976423.325
+            ],
+            [
+              573899.644,
+              2976423.969
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0167",
+        "block": "C1",
+        "owner": "Kamla Bairwa",
+        "ulpin_ready_id": "SYN-RJ-90657452-0167"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573971.38,
+              2976277.368
+            ],
+            [
+              573972.039,
+              2976319.815
+            ],
+            [
+              574037.507,
+              2976321.492
+            ],
+            [
+              574040.32,
+              2976278.493
+            ],
+            [
+              573971.38,
+              2976277.368
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0168",
+        "block": "C1",
+        "owner": "Mahesh Saini",
+        "ulpin_ready_id": "SYN-RJ-90687452-0168"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573972.039,
+              2976319.815
+            ],
+            [
+              573972.611,
+              2976354.759
+            ],
+            [
+              574035.531,
+              2976352.107
+            ],
+            [
+              574037.507,
+              2976321.492
+            ],
+            [
+              573972.039,
+              2976319.815
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0169",
+        "block": "C1",
+        "owner": "Hanuman Singh Yadav",
+        "ulpin_ready_id": "SYN-RJ-90717452-0169"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573972.611,
+              2976354.759
+            ],
+            [
+              573973.121,
+              2976384.136
+            ],
+            [
+              574033.724,
+              2976380.491
+            ],
+            [
+              574035.531,
+              2976352.107
+            ],
+            [
+              573972.611,
+              2976354.759
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0170",
+        "block": "C1",
+        "owner": "Lakhan Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-90657443-0170"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573900.482,
+              2976330.536
+            ],
+            [
+              573928.468,
+              2976331.809
+            ],
+            [
+              573927.929,
+              2976276.663
+            ],
+            [
+              573901.065,
+              2976276.232
+            ],
+            [
+              573900.482,
+              2976330.536
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0171",
+        "block": "C1",
+        "owner": "Meera Lal Jat",
+        "ulpin_ready_id": "SYN-RJ-90657447-0171"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573928.468,
+              2976331.809
+            ],
+            [
+              573972.262,
+              2976333.791
+            ],
+            [
+              573971.38,
+              2976277.368
+            ],
+            [
+              573927.929,
+              2976276.663
+            ],
+            [
+              573928.468,
+              2976331.809
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0172",
+        "block": "C1",
+        "owner": "Shyam Lal Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90707443-0172"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573899.935,
+              2976388.566
+            ],
+            [
+              573930.985,
+              2976386.69
+            ],
+            [
+              573931.628,
+              2976331.946
+            ],
+            [
+              573900.482,
+              2976330.536
+            ],
+            [
+              573899.935,
+              2976388.566
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0173",
+        "block": "C1",
+        "owner": "Ramesh Kumar Jat",
+        "ulpin_ready_id": "SYN-RJ-90707447-0173"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              573930.985,
+              2976386.69
+            ],
+            [
+              573973.121,
+              2976384.136
+            ],
+            [
+              573972.262,
+              2976333.791
+            ],
+            [
+              573931.628,
+              2976331.946
+            ],
+            [
+              573930.985,
+              2976386.69
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0174",
+        "block": "C1",
+        "owner": "Laxmi Rathore",
+        "ulpin_ready_id": "SYN-RJ-90777461-0174"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574117.805,
+              2976410.17
+            ],
+            [
+              574069.045,
+              2976412.704
+            ],
+            [
+              574066.45,
+              2976456.406
+            ],
+            [
+              574116.725,
+              2976455.404
+            ],
+            [
+              574117.805,
+              2976410.17
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0175",
+        "block": "C1",
+        "owner": "Mohan Verma",
+        "ulpin_ready_id": "SYN-RJ-90777457-0175"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574069.045,
+              2976412.704
+            ],
+            [
+              574031.57,
+              2976414.654
+            ],
+            [
+              574028.917,
+              2976457.154
+            ],
+            [
+              574066.45,
+              2976456.406
+            ],
+            [
+              574069.045,
+              2976412.704
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0176",
+        "block": "C1",
+        "owner": "Savitri Ram Saini",
+        "ulpin_ready_id": "SYN-RJ-90727462-0176"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574119.051,
+              2976359.574
+            ],
+            [
+              574079.527,
+              2976361.187
+            ],
+            [
+              574080.791,
+              2976412.096
+            ],
+            [
+              574117.805,
+              2976410.17
+            ],
+            [
+              574119.051,
+              2976359.574
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0177",
+        "block": "C1",
+        "owner": "Sunita Kumar Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90737458-0177"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574079.527,
+              2976361.187
+            ],
+            [
+              574034.839,
+              2976363.029
+            ],
+            [
+              574031.57,
+              2976414.654
+            ],
+            [
+              574080.791,
+              2976412.096
+            ],
+            [
+              574079.527,
+              2976361.187
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0178",
+        "block": "C1",
+        "owner": "Rukmani Kumar Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90657462-0178"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574076.157,
+              2976279.084
+            ],
+            [
+              574074.498,
+              2976325.902
+            ],
+            [
+              574120.01,
+              2976322.282
+            ],
+            [
+              574121.133,
+              2976279.837
+            ],
+            [
+              574076.157,
+              2976279.084
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0179",
+        "block": "C1",
+        "owner": "Kailash Choudhary",
+        "ulpin_ready_id": "SYN-RJ-90697462-0179"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574074.498,
+              2976325.902
+            ],
+            [
+              574073.282,
+              2976361.452
+            ],
+            [
+              574119.051,
+              2976359.574
+            ],
+            [
+              574120.01,
+              2976322.282
+            ],
+            [
+              574074.498,
+              2976325.902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0180",
+        "block": "C1",
+        "owner": "Ramdev Devi Verma",
+        "ulpin_ready_id": "SYN-RJ-90647458-0180"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574040.32,
+              2976278.493
+            ],
+            [
+              574037.903,
+              2976315.41
+            ],
+            [
+              574074.851,
+              2976315.762
+            ],
+            [
+              574076.157,
+              2976279.084
+            ],
+            [
+              574040.32,
+              2976278.493
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0181",
+        "block": "C1",
+        "owner": "Ramdev Prajapat",
+        "ulpin_ready_id": "SYN-RJ-90687457-0181"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574037.903,
+              2976315.41
+            ],
+            [
+              574034.839,
+              2976363.029
+            ],
+            [
+              574073.282,
+              2976361.452
+            ],
+            [
+              574074.851,
+              2976315.762
+            ],
+            [
+              574037.903,
+              2976315.41
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0182",
+        "block": "C2",
+        "owner": "Mohan Lal Rathore",
+        "ulpin_ready_id": "SYN-RJ-90757473-0182"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574183.254,
+              2976398.05
+            ],
+            [
+              574185.611,
+              2976430.34
+            ],
+            [
+              574232.384,
+              2976431.634
+            ],
+            [
+              574231.588,
+              2976400.033
+            ],
+            [
+              574183.254,
+              2976398.05
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0183",
+        "block": "C2",
+        "owner": "Kamla Singh Yadav",
+        "ulpin_ready_id": "SYN-RJ-90787473-0183"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574185.611,
+              2976430.34
+            ],
+            [
+              574187.554,
+              2976456.875
+            ],
+            [
+              574233.036,
+              2976457.162
+            ],
+            [
+              574232.384,
+              2976431.634
+            ],
+            [
+              574185.611,
+              2976430.34
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0184",
+        "block": "C2",
+        "owner": "Sunita Ram Meena",
+        "ulpin_ready_id": "SYN-RJ-90767468-0184"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574183.254,
+              2976398.05
+            ],
+            [
+              574130.632,
+              2976395.892
+            ],
+            [
+              574130.398,
+              2976456.526
+            ],
+            [
+              574187.554,
+              2976456.875
+            ],
+            [
+              574183.254,
+              2976398.05
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0185",
+        "block": "C2",
+        "owner": "Ramesh Das Yadav",
+        "ulpin_ready_id": "SYN-RJ-90717473-0185"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574230.385,
+              2976351.65
+            ],
+            [
+              574190.957,
+              2976351.389
+            ],
+            [
+              574189.191,
+              2976398.287
+            ],
+            [
+              574231.588,
+              2976400.033
+            ],
+            [
+              574230.385,
+              2976351.65
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0186",
+        "block": "C2",
+        "owner": "Hanuman Kumar Gurjar",
+        "ulpin_ready_id": "SYN-RJ-90717468-0186"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574190.957,
+              2976351.389
+            ],
+            [
+              574130.851,
+              2976350.989
+            ],
+            [
+              574130.632,
+              2976395.892
+            ],
+            [
+              574189.191,
+              2976398.287
+            ],
+            [
+              574190.957,
+              2976351.389
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0187",
+        "block": "C2",
+        "owner": "Kailash Choudhary",
+        "ulpin_ready_id": "SYN-RJ-90657472-0187"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574173.161,
+              2976278.013
+            ],
+            [
+              574175.328,
+              2976320.362
+            ],
+            [
+              574229.711,
+              2976323.69
+            ],
+            [
+              574228.636,
+              2976277.597
+            ],
+            [
+              574173.161,
+              2976278.013
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0188",
+        "block": "C2",
+        "owner": "Mohan Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90687472-0188"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574175.328,
+              2976320.362
+            ],
+            [
+              574176.928,
+              2976351.296
+            ],
+            [
+              574230.385,
+              2976351.65
+            ],
+            [
+              574229.711,
+              2976323.69
+            ],
+            [
+              574175.328,
+              2976320.362
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0189",
+        "block": "C2",
+        "owner": "Pushpa Singh Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90647467-0189"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574131.296,
+              2976278.327
+            ],
+            [
+              574131.105,
+              2976307.114
+            ],
+            [
+              574174.752,
+              2976309.119
+            ],
+            [
+              574173.161,
+              2976278.013
+            ],
+            [
+              574131.296,
+              2976278.327
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0190",
+        "block": "C2",
+        "owner": "Bhagwan Jat",
+        "ulpin_ready_id": "SYN-RJ-90677467-0190"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574131.105,
+              2976307.114
+            ],
+            [
+              574130.851,
+              2976350.989
+            ],
+            [
+              574176.928,
+              2976351.296
+            ],
+            [
+              574174.752,
+              2976309.119
+            ],
+            [
+              574131.105,
+              2976307.114
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0191",
+        "block": "C2",
+        "owner": "Ramesh Choudhary",
+        "ulpin_ready_id": "SYN-RJ-90737482-0191"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574278.758,
+              2976409.915
+            ],
+            [
+              574309.339,
+              2976409.228
+            ],
+            [
+              574312.343,
+              2976379.313
+            ],
+            [
+              574278.872,
+              2976379.931
+            ],
+            [
+              574278.758,
+              2976409.915
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0192",
+        "block": "C2",
+        "owner": "Rukmani Chand Rathore",
+        "ulpin_ready_id": "SYN-RJ-90737485-0192"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574309.339,
+              2976409.228
+            ],
+            [
+              574348.072,
+              2976408.346
+            ],
+            [
+              574348.399,
+              2976378.653
+            ],
+            [
+              574312.343,
+              2976379.313
+            ],
+            [
+              574309.339,
+              2976409.228
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0193",
+        "block": "C2",
+        "owner": "Savitri Yadav",
+        "ulpin_ready_id": "SYN-RJ-90777481-0193"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574278.581,
+              2976457.438
+            ],
+            [
+              574307.211,
+              2976457.613
+            ],
+            [
+              574310.53,
+              2976409.197
+            ],
+            [
+              574278.758,
+              2976409.915
+            ],
+            [
+              574278.581,
+              2976457.438
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0194",
+        "block": "C2",
+        "owner": "Santosh Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90777485-0194"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574307.211,
+              2976457.613
+            ],
+            [
+              574347.534,
+              2976457.862
+            ],
+            [
+              574348.072,
+              2976408.346
+            ],
+            [
+              574310.53,
+              2976409.197
+            ],
+            [
+              574307.211,
+              2976457.613
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0195",
+        "block": "C2",
+        "owner": "Hanuman Devi Sharma",
+        "ulpin_ready_id": "SYN-RJ-90757478-0195"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574278.872,
+              2976379.931
+            ],
+            [
+              574231.104,
+              2976380.807
+            ],
+            [
+              574233.036,
+              2976457.162
+            ],
+            [
+              574278.581,
+              2976457.438
+            ],
+            [
+              574278.872,
+              2976379.931
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0196",
+        "block": "C2",
+        "owner": "Hanuman Kumar Bairwa",
+        "ulpin_ready_id": "SYN-RJ-90657483-0196"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574280.084,
+              2976277.207
+            ],
+            [
+              574278.992,
+              2976322.331
+            ],
+            [
+              574349.016,
+              2976325.985
+            ],
+            [
+              574349.631,
+              2976276.675
+            ],
+            [
+              574280.084,
+              2976277.207
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0197",
+        "block": "C2",
+        "owner": "Lakhan Ram Meena",
+        "ulpin_ready_id": "SYN-RJ-90697482-0197"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574277.65,
+              2976379.952
+            ],
+            [
+              574316.75,
+              2976379.23
+            ],
+            [
+              574317.911,
+              2976324.362
+            ],
+            [
+              574278.992,
+              2976322.331
+            ],
+            [
+              574277.65,
+              2976379.952
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0198",
+        "block": "C2",
+        "owner": "Bhanwar Prajapat",
+        "ulpin_ready_id": "SYN-RJ-90697485-0198"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574316.75,
+              2976379.23
+            ],
+            [
+              574348.399,
+              2976378.653
+            ],
+            [
+              574349.016,
+              2976325.985
+            ],
+            [
+              574317.911,
+              2976324.362
+            ],
+            [
+              574316.75,
+              2976379.23
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0199",
+        "block": "C2",
+        "owner": "Meera Bairwa",
+        "ulpin_ready_id": "SYN-RJ-90657477-0199"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574228.636,
+              2976277.597
+            ],
+            [
+              574230.124,
+              2976340.917
+            ],
+            [
+              574278.503,
+              2976342.893
+            ],
+            [
+              574280.084,
+              2976277.207
+            ],
+            [
+              574228.636,
+              2976277.597
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0200",
+        "block": "C2",
+        "owner": "Rukmani Prajapat",
+        "ulpin_ready_id": "SYN-RJ-90707477-0200"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574230.124,
+              2976340.917
+            ],
+            [
+              574231.104,
+              2976380.807
+            ],
+            [
+              574277.65,
+              2976379.952
+            ],
+            [
+              574278.503,
+              2976342.893
+            ],
+            [
+              574230.124,
+              2976340.917
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0201",
+        "block": "C3",
+        "owner": "Gopal Devi Rathore",
+        "ulpin_ready_id": "SYN-RJ-90737496-0201"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574419.609,
+              2976358.398
+            ],
+            [
+              574417.78,
+              2976420.119
+            ],
+            [
+              574468.303,
+              2976419.926
+            ],
+            [
+              574467.615,
+              2976359.365
+            ],
+            [
+              574419.609,
+              2976358.398
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0202",
+        "block": "C3",
+        "owner": "Kamla Yadav",
+        "ulpin_ready_id": "SYN-RJ-90777496-0202"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574417.78,
+              2976420.119
+            ],
+            [
+              574416.667,
+              2976458.195
+            ],
+            [
+              574468.749,
+              2976458.441
+            ],
+            [
+              574468.303,
+              2976419.926
+            ],
+            [
+              574417.78,
+              2976420.119
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0203",
+        "block": "C3",
+        "owner": "Savitri Lal Sharma",
+        "ulpin_ready_id": "SYN-RJ-90717491-0203"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574361.653,
+              2976357.249
+            ],
+            [
+              574361.405,
+              2976384.584
+            ],
+            [
+              574418.891,
+              2976382.594
+            ],
+            [
+              574419.609,
+              2976358.398
+            ],
+            [
+              574361.653,
+              2976357.249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0204",
+        "block": "C3",
+        "owner": "Laxmi Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90747491-0204"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574361.405,
+              2976384.584
+            ],
+            [
+              574361.112,
+              2976418.119
+            ],
+            [
+              574417.877,
+              2976416.859
+            ],
+            [
+              574418.891,
+              2976382.594
+            ],
+            [
+              574361.405,
+              2976384.584
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0205",
+        "block": "C3",
+        "owner": "Santosh Singh Prajapat",
+        "ulpin_ready_id": "SYN-RJ-90777491-0205"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574361.112,
+              2976418.119
+            ],
+            [
+              574360.778,
+              2976457.924
+            ],
+            [
+              574416.667,
+              2976458.195
+            ],
+            [
+              574417.877,
+              2976416.859
+            ],
+            [
+              574361.112,
+              2976418.119
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0206",
+        "block": "C3",
+        "owner": "Hanuman Chand Sharma",
+        "ulpin_ready_id": "SYN-RJ-90657494-0206"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574406.217,
+              2976325.227
+            ],
+            [
+              574436.379,
+              2976323.903
+            ],
+            [
+              574438.402,
+              2976277.082
+            ],
+            [
+              574407.737,
+              2976277.108
+            ],
+            [
+              574406.217,
+              2976325.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0207",
+        "block": "C3",
+        "owner": "Lakhan Gurjar",
+        "ulpin_ready_id": "SYN-RJ-90657497-0207"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574436.379,
+              2976323.903
+            ],
+            [
+              574467.21,
+              2976322.55
+            ],
+            [
+              574466.72,
+              2976277.057
+            ],
+            [
+              574438.402,
+              2976277.082
+            ],
+            [
+              574436.379,
+              2976323.903
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0208",
+        "block": "C3",
+        "owner": "Shyam Devi Prajapat",
+        "ulpin_ready_id": "SYN-RJ-90687496-0208"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574406.217,
+              2976325.227
+            ],
+            [
+              574405.196,
+              2976358.115
+            ],
+            [
+              574467.615,
+              2976359.365
+            ],
+            [
+              574467.21,
+              2976322.55
+            ],
+            [
+              574406.217,
+              2976325.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0209",
+        "block": "C3",
+        "owner": "Narayan Lal Verma",
+        "ulpin_ready_id": "SYN-RJ-90657491-0209"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574362.424,
+              2976277.139
+            ],
+            [
+              574361.939,
+              2976326.298
+            ],
+            [
+              574406.068,
+              2976329.881
+            ],
+            [
+              574407.737,
+              2976277.108
+            ],
+            [
+              574362.424,
+              2976277.139
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0210",
+        "block": "C3",
+        "owner": "Ramdev Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90687490-0210"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574361.939,
+              2976326.298
+            ],
+            [
+              574361.653,
+              2976357.249
+            ],
+            [
+              574405.196,
+              2976358.115
+            ],
+            [
+              574406.068,
+              2976329.881
+            ],
+            [
+              574361.939,
+              2976326.298
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0211",
+        "block": "C3",
+        "owner": "Dinesh Ram Yadav",
+        "ulpin_ready_id": "SYN-RJ-90727507-0211"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574523.424,
+              2976360.396
+            ],
+            [
+              574525.495,
+              2976409.559
+            ],
+            [
+              574581.061,
+              2976406.477
+            ],
+            [
+              574580.663,
+              2976363.349
+            ],
+            [
+              574523.424,
+              2976360.396
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0212",
+        "block": "C3",
+        "owner": "Sunita Chand Jat",
+        "ulpin_ready_id": "SYN-RJ-90767508-0212"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574525.495,
+              2976409.559
+            ],
+            [
+              574527.571,
+              2976458.733
+            ],
+            [
+              574581.542,
+              2976459.009
+            ],
+            [
+              574581.061,
+              2976406.477
+            ],
+            [
+              574525.495,
+              2976409.559
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0213",
+        "block": "C3",
+        "owner": "Sunita Chand Choudhary",
+        "ulpin_ready_id": "SYN-RJ-90727502-0213"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574467.594,
+              2976357.516
+            ],
+            [
+              574468.144,
+              2976405.546
+            ],
+            [
+              574525.586,
+              2976411.789
+            ],
+            [
+              574523.424,
+              2976360.396
+            ],
+            [
+              574467.594,
+              2976357.516
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0214",
+        "block": "C3",
+        "owner": "Bhanwar Chand Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90767501-0214"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574468.749,
+              2976458.441
+            ],
+            [
+              574502.029,
+              2976458.61
+            ],
+            [
+              574502.809,
+              2976409.314
+            ],
+            [
+              574468.144,
+              2976405.546
+            ],
+            [
+              574468.749,
+              2976458.441
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0215",
+        "block": "C3",
+        "owner": "Suresh Meena",
+        "ulpin_ready_id": "SYN-RJ-90777504-0215"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574502.029,
+              2976458.61
+            ],
+            [
+              574527.571,
+              2976458.733
+            ],
+            [
+              574525.586,
+              2976411.789
+            ],
+            [
+              574502.809,
+              2976409.314
+            ],
+            [
+              574502.029,
+              2976458.61
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0216",
+        "block": "C3",
+        "owner": "Pushpa Saini",
+        "ulpin_ready_id": "SYN-RJ-90647508-0216"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574535.627,
+              2976277.013
+            ],
+            [
+              574533.621,
+              2976320.467
+            ],
+            [
+              574580.27,
+              2976321.029
+            ],
+            [
+              574579.875,
+              2976276.987
+            ],
+            [
+              574535.627,
+              2976277.013
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0217",
+        "block": "C3",
+        "owner": "Meera Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90687508-0217"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574533.621,
+              2976320.467
+            ],
+            [
+              574531.765,
+              2976360.824
+            ],
+            [
+              574580.663,
+              2976363.349
+            ],
+            [
+              574580.27,
+              2976321.029
+            ],
+            [
+              574533.621,
+              2976320.467
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0218",
+        "block": "C3",
+        "owner": "Narayan Lal Choudhary",
+        "ulpin_ready_id": "SYN-RJ-90647502-0218"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574466.72,
+              2976277.057
+            ],
+            [
+              574467.17,
+              2976319.334
+            ],
+            [
+              574533.651,
+              2976319.788
+            ],
+            [
+              574535.627,
+              2976277.013
+            ],
+            [
+              574466.72,
+              2976277.057
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0219",
+        "block": "C3",
+        "owner": "Bhagwan Choudhary",
+        "ulpin_ready_id": "SYN-RJ-90687502-0219"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574467.17,
+              2976319.334
+            ],
+            [
+              574467.594,
+              2976357.516
+            ],
+            [
+              574531.765,
+              2976360.824
+            ],
+            [
+              574533.651,
+              2976319.788
+            ],
+            [
+              574467.17,
+              2976319.334
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0220",
+        "block": "C4",
+        "owner": "Shyam Rathore",
+        "ulpin_ready_id": "SYN-RJ-90727520-0220"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574653.815,
+              2976366.791
+            ],
+            [
+              574653.815,
+              2976407.324
+            ],
+            [
+              574698.416,
+              2976405.73
+            ],
+            [
+              574700.399,
+              2976369.446
+            ],
+            [
+              574653.815,
+              2976366.791
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0221",
+        "block": "C4",
+        "owner": "Pushpa Bairwa",
+        "ulpin_ready_id": "SYN-RJ-90767520-0221"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574653.815,
+              2976407.324
+            ],
+            [
+              574653.803,
+              2976455.881
+            ],
+            [
+              574695.637,
+              2976456.822
+            ],
+            [
+              574698.416,
+              2976405.73
+            ],
+            [
+              574653.815,
+              2976407.324
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0222",
+        "block": "C4",
+        "owner": "Geeta Prajapat",
+        "ulpin_ready_id": "SYN-RJ-90737514-0222"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574590.082,
+              2976363.2
+            ],
+            [
+              574590.919,
+              2976419.639
+            ],
+            [
+              574653.812,
+              2976421.035
+            ],
+            [
+              574653.815,
+              2976366.791
+            ],
+            [
+              574590.082,
+              2976363.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0223",
+        "block": "C4",
+        "owner": "Laxmi Chand Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90777515-0223"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574590.919,
+              2976419.639
+            ],
+            [
+              574591.428,
+              2976454.488
+            ],
+            [
+              574653.803,
+              2976455.881
+            ],
+            [
+              574653.812,
+              2976421.035
+            ],
+            [
+              574590.919,
+              2976419.639
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0224",
+        "block": "C4",
+        "owner": "Bhanwar Rathore",
+        "ulpin_ready_id": "SYN-RJ-90657520-0224"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574660.861,
+              2976278.761
+            ],
+            [
+              574658.72,
+              2976329.558
+            ],
+            [
+              574702.685,
+              2976327.397
+            ],
+            [
+              574705.326,
+              2976278.986
+            ],
+            [
+              574660.861,
+              2976278.761
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0225",
+        "block": "C4",
+        "owner": "Prakash Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90697520-0225"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574658.72,
+              2976329.558
+            ],
+            [
+              574657.137,
+              2976366.983
+            ],
+            [
+              574700.399,
+              2976369.446
+            ],
+            [
+              574702.685,
+              2976327.397
+            ],
+            [
+              574658.72,
+              2976329.558
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0226",
+        "block": "C4",
+        "owner": "Narayan Lal Khandelwal",
+        "ulpin_ready_id": "SYN-RJ-90657513-0226"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574589.569,
+              2976327.593
+            ],
+            [
+              574618.388,
+              2976327.926
+            ],
+            [
+              574620.518,
+              2976278.568
+            ],
+            [
+              574588.854,
+              2976278.423
+            ],
+            [
+              574589.569,
+              2976327.593
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0227",
+        "block": "C4",
+        "owner": "Geeta Kumar Choudhary",
+        "ulpin_ready_id": "SYN-RJ-90657516-0227"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574618.388,
+              2976327.926
+            ],
+            [
+              574658.76,
+              2976328.409
+            ],
+            [
+              574660.861,
+              2976278.761
+            ],
+            [
+              574620.518,
+              2976278.568
+            ],
+            [
+              574618.388,
+              2976327.926
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0228",
+        "block": "C4",
+        "owner": "Suresh Chand Jat",
+        "ulpin_ready_id": "SYN-RJ-90697515-0228"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574589.569,
+              2976327.593
+            ],
+            [
+              574590.082,
+              2976363.2
+            ],
+            [
+              574657.137,
+              2976366.983
+            ],
+            [
+              574658.76,
+              2976328.409
+            ],
+            [
+              574589.569,
+              2976327.593
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0229",
+        "block": "C4",
+        "owner": "Dinesh Kumar Rathore",
+        "ulpin_ready_id": "SYN-RJ-90757531-0229"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574807.871,
+              2976378.412
+            ],
+            [
+              574765.307,
+              2976380.813
+            ],
+            [
+              574758.405,
+              2976458.263
+            ],
+            [
+              574807.211,
+              2976459.409
+            ],
+            [
+              574807.871,
+              2976378.412
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0230",
+        "block": "C4",
+        "owner": "Suresh Sharma",
+        "ulpin_ready_id": "SYN-RJ-90737525-0230"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574699.574,
+              2976384.553
+            ],
+            [
+              574697.692,
+              2976419.11
+            ],
+            [
+              574761.953,
+              2976418.519
+            ],
+            [
+              574765.307,
+              2976380.813
+            ],
+            [
+              574699.574,
+              2976384.553
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0231",
+        "block": "C4",
+        "owner": "Laxmi Lal Jat",
+        "ulpin_ready_id": "SYN-RJ-90777525-0231"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574697.692,
+              2976419.11
+            ],
+            [
+              574695.637,
+              2976456.822
+            ],
+            [
+              574758.405,
+              2976458.263
+            ],
+            [
+              574761.953,
+              2976418.519
+            ],
+            [
+              574697.692,
+              2976419.11
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0232",
+        "block": "C4",
+        "owner": "Gopal Kumar Yadav",
+        "ulpin_ready_id": "SYN-RJ-90647531-0232"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574764.957,
+              2976279.309
+            ],
+            [
+              574762.954,
+              2976310.618
+            ],
+            [
+              574808.427,
+              2976309.958
+            ],
+            [
+              574808.679,
+              2976279.568
+            ],
+            [
+              574764.957,
+              2976279.309
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0233",
+        "block": "C4",
+        "owner": "Sunita Singh Shekhawat",
+        "ulpin_ready_id": "SYN-RJ-90667531-0233"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574762.954,
+              2976310.618
+            ],
+            [
+              574761.525,
+              2976332.837
+            ],
+            [
+              574808.28,
+              2976327.913
+            ],
+            [
+              574808.427,
+              2976309.958
+            ],
+            [
+              574762.954,
+              2976310.618
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0234",
+        "block": "C4",
+        "owner": "Savitri Bairwa",
+        "ulpin_ready_id": "SYN-RJ-90697530-0234"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574758.436,
+              2976381.203
+            ],
+            [
+              574783.276,
+              2976379.801
+            ],
+            [
+              574784.264,
+              2976330.438
+            ],
+            [
+              574761.525,
+              2976332.837
+            ],
+            [
+              574758.436,
+              2976381.203
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0235",
+        "block": "C4",
+        "owner": "Sunita Yadav",
+        "ulpin_ready_id": "SYN-RJ-90697532-0235"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574783.276,
+              2976379.801
+            ],
+            [
+              574807.871,
+              2976378.412
+            ],
+            [
+              574808.28,
+              2976327.913
+            ],
+            [
+              574784.264,
+              2976330.438
+            ],
+            [
+              574783.276,
+              2976379.801
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0236",
+        "block": "C4",
+        "owner": "Laxmi Chand Kumawat",
+        "ulpin_ready_id": "SYN-RJ-90647526-0236"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574705.326,
+              2976278.986
+            ],
+            [
+              574703.702,
+              2976308.744
+            ],
+            [
+              574763.155,
+              2976307.399
+            ],
+            [
+              574764.957,
+              2976279.309
+            ],
+            [
+              574705.326,
+              2976278.986
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0237",
+        "block": "C4",
+        "owner": "Laxmi Kumar Rathore",
+        "ulpin_ready_id": "SYN-RJ-90677525-0237"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574703.702,
+              2976308.744
+            ],
+            [
+              574701.778,
+              2976344.182
+            ],
+            [
+              574761.082,
+              2976339.767
+            ],
+            [
+              574763.155,
+              2976307.399
+            ],
+            [
+              574703.702,
+              2976308.744
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "KH-0238",
+        "block": "C4",
+        "owner": "Savitri Yadav",
+        "ulpin_ready_id": "SYN-RJ-90707525-0238"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              574701.778,
+              2976344.182
+            ],
+            [
+              574699.574,
+              2976384.553
+            ],
+            [
+              574758.436,
+              2976381.203
+            ],
+            [
+              574761.082,
+              2976339.767
+            ],
+            [
+              574701.778,
+              2976344.182
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
