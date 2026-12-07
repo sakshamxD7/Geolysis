@@ -5,6 +5,7 @@ from __future__ import annotations
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Any
+from fastapi.staticfiles import StaticFiles
 
 from fastapi import FastAPI, File, HTTPException, Query, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
@@ -259,3 +260,21 @@ def get_orthomosaic(filename: str) -> FileResponse:
     if not path or not path.exists():
         raise HTTPException(status_code=404, detail="Orthomosaic image not found.")
     return FileResponse(path, media_type="image/png")
+# Serve React frontend (single Render deployment)
+FRONTEND_DIST = Path(__file__).resolve().parents[2] / "web" / "dist"
+
+if FRONTEND_DIST.exists():
+    app.mount(
+        "/assets",
+        StaticFiles(directory=FRONTEND_DIST / "assets"),
+        name="assets",
+    )
+
+    @app.get("/{full_path:path}")
+    async def serve_frontend(full_path: str):
+        requested_file = FRONTEND_DIST / full_path
+
+        if requested_file.is_file():
+            return FileResponse(requested_file)
+
+        return FileResponse(FRONTEND_DIST / "index.html")
